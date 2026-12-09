@@ -1,0 +1,7 @@
+outcome,held fixed,odds ratio per 100 ppm,95 % low,95 % high,p
+kerlink001 received the frame,CO2 only,0.943384,0.909527,0.978502,0.001775
+kerlink001 received the frame,"device, hour, weekday, SF",0.977045,0.928154,1.028512,0.375277
+kerlink001 received the frame,and month,1.03708,0.989217,1.087258,0.130971
+kerlink001 received the frame,"device, hour, weekday, SF; clusters by week",0.977045,0.922568,1.034739,0.427572
+the frame is in the cleaned file,CO2 only,0.839798,0.787127,0.895994,0.0
+the frame is in the cleaned file,"device, hour, weekday, SF",0.856703,0.794078,0.924267,6.5e-05

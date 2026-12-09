@@ -1,0 +1,24 @@
+quantity,value
+profile: PDR system (%) min,50.8124
+profile: PDR system (%) median,88.8448
+profile: PDR system (%) max,92.8845
+profile: PDR frame (%) min,56.1028
+profile: PDR frame (%) median,97.1115
+profile: PDR frame (%) max,99.143
+profile: PDR filtered (%) min,95.2645
+profile: PDR filtered (%) median,98.8301
+profile: PDR filtered (%) max,99.2096
+Q5 - Q1 of bins: PDR filtered (%),-0.5119
+Q5 - Q1 of bins: PDR kerlink001 (%),-0.2303
+Q5 - Q1 of bins: PDR network (%),-0.0222
+frames in the models,2689455.0
+Q5 - Q1 of frames: kerlink001 PDR (points),-0.2127
+OR per 100 ppm: kerlink001 received the frame; CO2 only,0.9434
+"OR per 100 ppm: kerlink001 received the frame; device, hour, weekday, SF",0.977
+OR per 100 ppm: kerlink001 received the frame; and month,1.0371
+"OR per 100 ppm: kerlink001 received the frame; device, hour, weekday, SF; clusters by week",0.977
+OR per 100 ppm: the frame is in the cleaned file; CO2 only,0.8398
+"OR per 100 ppm: the frame is in the cleaned file; device, hour, weekday, SF",0.8567
+"Q5 - Q1 of frames, adjusted: kerlink001 PDR (points)",-0.126
+"Q5 - Q1 of frames, adjusted: 95 % low (points)",-0.3734
+"Q5 - Q1 of frames, adjusted: 95 % high (points)",0.1214
