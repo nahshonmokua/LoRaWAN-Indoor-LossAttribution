@@ -29,7 +29,9 @@ RAW_COLUMNS = {"time": "db_time", "received_at": "received_at", "end_device_ids_
                "uplink_message_f_port": "port", "uplink_message_frm_payload": "payload",
                "uplink_message_settings_data_rate_lora_spreading_factor": "sf", "uplink_message_settings_frequency": "freq",
                "uplink_message_consumed_airtime": "toa", "uplink_message_decoded_payload_co2": "co2",
-               **{slot: f"gw{i}" for i, slot in enumerate(SLOTS)}}
+               "uplink_message_received_at": "ns_received_at",
+               **{slot: f"gw{i}" for i, slot in enumerate(SLOTS)},
+               **{f"uplink_message_rx_metadata_{i}_time": f"gt{i}" for i in range(3)}}   # slot 3 has no time in the export
 
 
 def read_raw():
@@ -37,7 +39,7 @@ def read_raw():
     raw = pd.read_csv(RAW, usecols=list(RAW_COLUMNS), low_memory=False).rename(columns=RAW_COLUMNS)
     raw = raw[raw["device"].isin(DEVICES)].copy()
     raw["device"] = raw["device"].map(DEVICES)
-    for c in ("db_time", "received_at"):
+    for c in ("db_time", "received_at", "ns_received_at", "gt0", "gt1", "gt2"):
         raw[c] = pd.to_datetime(raw[c], utc=True, format="mixed")
     raw = raw[(raw["received_at"] >= START) & (raw["received_at"] < END)].copy()
     raw["f"] = raw["f"].fillna(0).astype("int64")
@@ -63,13 +65,20 @@ def schedule_sf(p, new):
 def build_frames(raw):
     """One row per frame: when the network received it, its counters, settings and CO2, the gateways that received it, the rows
     of the raw export that store it, and whether Zenodo v4 file 1 (kerlink001, before the cleaning) and file 3 (after it) hold it,
-    with the database time of its row in file 3, the clock of that file."""
+    with the database time of its row in file 3, the clock of that file. Two more times: the network server's time of the first
+    copy it received (ns_received_at) and kerlink001's own clock at reception (kerlink_time; the community gateways give none)."""
     gw = raw[[f"gw{i}" for i in range(4)]]
-    raw = raw.assign(by_kerlink=gw.eq(GATEWAY).any(axis=1), by_community=(gw.notna() & gw.ne(GATEWAY)).any(axis=1))
+    kerlink_time = raw["gt0"].where(gw["gw0"].eq(GATEWAY))
+    for i in (1, 2):
+        kerlink_time = kerlink_time.fillna(raw[f"gt{i}"].where(gw[f"gw{i}"].eq(GATEWAY)))
+    raw = raw.assign(by_kerlink=gw.eq(GATEWAY).any(axis=1), by_community=(gw.notna() & gw.ne(GATEWAY)).any(axis=1),
+                     kerlink_time=kerlink_time)
     key = ["device", "session_key", "f"]
     g = raw.groupby(key, sort=False)
     assert g["received_at"].nunique().eq(1).all() and g["payload"].nunique().eq(1).all()   # copies of a frame are identical
-    frames = g.agg(received_at=("received_at", "first"), copies=("received_at", "size"), by_kerlink=("by_kerlink", "max"),
+    assert g["ns_received_at"].nunique().eq(1).all()
+    frames = g.agg(received_at=("received_at", "first"), ns_received_at=("ns_received_at", "first"),
+                   kerlink_time=("kerlink_time", "max"), copies=("received_at", "size"), by_kerlink=("by_kerlink", "max"),
                    by_community=("by_community", "max"), p=("p", "first"), sf=("sf", "first"), freq=("freq", "first"),
                    toa=("toa", "first"), co2=("co2", "first"), payload=("payload", "first")).reset_index()
     frames["modem_text"] = modem_text(frames["payload"])
@@ -97,8 +106,8 @@ def build_frames(raw):
     rows = hit.groupby(key).agg(cleaned_rows=("db_time", "size"), cleaned_time=("db_time", "min")).reset_index()
     frames = frames.merge(rows, on=key, how="left")
     frames["cleaned_rows"] = frames["cleaned_rows"].fillna(0).astype("int64")
-    columns = ["device", "session", "f", "received_at", "p", "sf", "freq", "toa", "co2", "copies", "by_kerlink",
-               "by_community", "kerlink", "cleaned_rows", "cleaned_time", "modem_text", "new_schedule"]
+    columns = ["device", "session", "f", "received_at", "ns_received_at", "kerlink_time", "p", "sf", "freq", "toa", "co2",
+               "copies", "by_kerlink", "by_community", "kerlink", "cleaned_rows", "cleaned_time", "modem_text", "new_schedule"]
     return frames[columns].sort_values(["device", "session", "f"]).reset_index(drop=True)
 
 
