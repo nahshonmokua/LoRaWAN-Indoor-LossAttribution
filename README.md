@@ -71,7 +71,7 @@ Python 3.12 with the packages of [`requirements.txt`](requirements.txt), on the 
 
 ## Origin of the method
 
-The packet-counter reconstruction is the method of Vincent Mwenda Mworia's Master's thesis, *Event-Conditioned Reliability Analysis of Indoor LoRaWAN Links Using Packet-Counter Reconstruction* (University of Siegen, 2026, [doi:10.5281/zenodo.24127720](https://doi.org/10.5281/zenodo.24127720)), and of his analysis code, [vincentmworia/Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction](https://github.com/vincentmworia/Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction). This repository applies it rule for rule to the cleaned file and rebuilds it on frames, with the record of every gateway, the removals of the cleaning and the timing of the attempts.
+The packet-counter reconstruction is the method of Vincent Mwenda Mworia's Master's thesis, *Event-Conditioned Reliability Analysis of Indoor LoRaWAN Links Using Packet-Counter Reconstruction* (University of Siegen, 2026, [doi:10.5281/zenodo.24127720](https://doi.org/10.5281/zenodo.24127720)), and of the analysis code that goes with it, [vincentmworia/Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction](https://github.com/vincentmworia/Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction). This repository applies it rule for rule to the cleaned file and rebuilds it on frames, with the record of every gateway, the removals of the cleaning and the timing of the attempts.
 
 ## Citation
 
