@@ -1,0 +1,12 @@
+file,quantity,count
+v4 file 1,rows,2663653
+v4 file 1,rows of a seventh device,12
+v4 file 1,rows that repeat a frame of the six devices,15
+v4 file 1,frames: those of the raw export that kerlink001 received,2663626
+v4 file 3,rows,2660274
+v4 file 3,frames,2660268
+v4 file 3,frames held twice,6
+cleaning,kerlink001 frames removed,3358
+modem text,frames whose payload holds the modem's command text,28
+modem text,of these in v4 file 1,26
+modem text,of these in v4 file 3,0

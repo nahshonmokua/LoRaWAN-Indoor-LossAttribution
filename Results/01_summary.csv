@@ -1,0 +1,24 @@
+quantity,value
+"raw rows, six devices, one year",3255315.0
+raw rows that are confirmed uplinks,3255315.0
+frames,2694501.0
+frames stored more than once,312653.0
+most copies of one frame,6.0
+sessions,37.0
+frames received by kerlink001,2663626.0
+frames received by a community gateway,1671997.0
+frames received by community gateways only,30875.0
+v4 file 1: rows,2663653.0
+v4 file 1: rows of a seventh device,12.0
+v4 file 1: rows that repeat a frame of the six devices,15.0
+v4 file 1: frames: those of the raw export that kerlink001 received,2663626.0
+v4 file 3: rows,2660274.0
+v4 file 3: frames,2660268.0
+v4 file 3: frames held twice,6.0
+cleaning: kerlink001 frames removed,3358.0
+modem text: frames whose payload holds the modem's command text,28.0
+modem text: of these in v4 file 1,26.0
+modem text: of these in v4 file 3,0.0
+"frames that follow the schedule, SF12 to SF7, until 4 July 2025 (%)",99.861
+"frames that follow the schedule, SF7 to SF10, from 4 July 2025 (%)",99.963
+frames at SF11 or SF12 after the firmware change,48.0
