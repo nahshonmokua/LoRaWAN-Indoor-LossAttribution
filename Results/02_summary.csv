@@ -1,0 +1,43 @@
+quantity,value
+cleaned file: rows (received uplinks),2660274.0
+cleaned file: resets (frame counter decreases),27.0
+cleaned file: attempts that sent no frame,251364.0
+cleaned file: missing frames,233916.0
+cleaned file: attempts,3145554.0
+cleaned file: shared interruptions,84.0
+cleaned file: hours in shared interruptions,628.08
+cleaned file: longest shared interruption (h),199.7
+cleaned file: intervals that overlap a shared interruption,478.0
+cleaned file: missing frames in intervals that overlap one,200843.0
+cleaned file: missing frames in other intervals,33073.0
+cleaned file: rows that close other intervals,2659796.0
+cleaned file: PDR system (%),84.573
+cleaned file: PDR frame (%),91.918
+cleaned file: PDR outside shared interruptions (%),98.772
+kerlink001 after the cleaning: frames,2660268.0
+kerlink001 after the cleaning: missing frames,233898.0
+kerlink001 after the cleaning: shared silences,80.0
+kerlink001 after the cleaning: hours in shared silences,628.22
+kerlink001 after the cleaning: missing frames in intervals that overlap one,200847.0
+kerlink001 after the cleaning: missing frames in other intervals,33051.0
+kerlink001 after the cleaning: PDR frame (%),91.918
+kerlink001 after the cleaning: PDR outside shared silences (%),98.773
+kerlink001 before the cleaning: frames,2663626.0
+kerlink001 before the cleaning: missing frames,230610.0
+kerlink001 before the cleaning: shared silences,80.0
+kerlink001 before the cleaning: hours in shared silences,628.14
+kerlink001 before the cleaning: missing frames in intervals that overlap one,200777.0
+kerlink001 before the cleaning: missing frames in other intervals,29833.0
+kerlink001 before the cleaning: PDR frame (%),92.032
+kerlink001 before the cleaning: PDR outside shared silences (%),98.892
+network: frames,2694501.0
+network: missing frames,199737.0
+network: shared silences,114.0
+network: hours in shared silences,606.32
+network: missing frames in intervals that overlap one,199442.0
+network: missing frames in other intervals,295.0
+network: PDR frame (%),93.099
+network: PDR outside shared silences (%),99.989
+network: frames transmitted within the sessions' spans,2894238.0
+network: attempts that sent no frame,251379.0
+network: attempts,3145617.0

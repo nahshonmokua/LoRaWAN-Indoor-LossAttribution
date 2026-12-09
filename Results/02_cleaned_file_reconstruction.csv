@@ -1,0 +1,16 @@
+quantity,value
+rows (received uplinks),2660274.0
+resets (frame counter decreases),27.0
+attempts that sent no frame,251364.0
+missing frames,233916.0
+attempts,3145554.0
+shared interruptions,84.0
+hours in shared interruptions,628.08
+longest shared interruption (h),199.7
+intervals that overlap a shared interruption,478.0
+missing frames in intervals that overlap one,200843.0
+missing frames in other intervals,33073.0
+rows that close other intervals,2659796.0
+PDR system (%),84.573
+PDR frame (%),91.918
+PDR outside shared interruptions (%),98.772

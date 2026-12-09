@@ -1,0 +1,9 @@
+quantity,kerlink001 after the cleaning,kerlink001 before the cleaning,network
+frames,2660268.0,2663626.0,2694501.0
+missing frames,233898.0,230610.0,199737.0
+shared silences,80.0,80.0,114.0
+hours in shared silences,628.22,628.14,606.32
+missing frames in intervals that overlap one,200847.0,200777.0,199442.0
+missing frames in other intervals,33051.0,29833.0,295.0
+PDR frame (%),91.918,92.032,93.099
+PDR outside shared silences (%),98.773,98.892,99.989

@@ -1,0 +1,41 @@
+minutes,record,silences,hours,missing in silences,PDR outside silences (%)
+2,cleaned file,105,629.08,201076,98.78
+2,kerlink001 after the cleaning,99,629.14,201110,98.782
+2,kerlink001 before the cleaning,99,629.04,200917,98.897
+2,network,337,615.54,199572,99.994
+3,cleaned file,93,628.58,201021,98.778
+3,kerlink001 after the cleaning,88,628.67,201041,98.78
+3,kerlink001 before the cleaning,87,628.53,200826,98.894
+3,network,148,608.16,199483,99.991
+4,cleaned file,84,628.08,200843,98.772
+4,kerlink001 after the cleaning,80,628.22,200847,98.773
+4,kerlink001 before the cleaning,80,628.14,200777,98.892
+4,network,114,606.32,199442,99.989
+5,cleaned file,81,627.85,200812,98.771
+5,kerlink001 after the cleaning,79,628.15,200827,98.772
+5,kerlink001 before the cleaning,79,628.07,200757,98.891
+5,network,103,605.47,199422,99.988
+6,cleaned file,78,627.58,200763,98.769
+6,kerlink001 after the cleaning,77,627.96,200809,98.771
+6,kerlink001 before the cleaning,77,627.88,200739,98.891
+6,network,89,604.14,199410,99.988
+8,cleaned file,75,627.22,200682,98.766
+8,kerlink001 after the cleaning,75,627.71,200744,98.769
+8,kerlink001 before the cleaning,75,627.63,200674,98.888
+8,network,74,602.54,199221,99.981
+10,cleaned file,73,626.94,200567,98.762
+10,kerlink001 after the cleaning,74,627.57,200703,98.767
+10,kerlink001 before the cleaning,74,627.49,200633,98.887
+10,network,73,602.4,199180,99.979
+15,cleaned file,66,625.47,200170,98.747
+15,kerlink001 after the cleaning,65,625.67,200167,98.748
+15,kerlink001 before the cleaning,65,625.59,200089,98.867
+15,network,65,600.72,198656,99.96
+30,cleaned file,51,620.21,198428,98.683
+30,kerlink001 after the cleaning,52,621.04,198649,98.692
+30,kerlink001 before the cleaning,52,620.95,198611,98.813
+30,network,52,596.08,197183,99.905
+60,cleaned file,34,609.4,194816,98.551
+60,kerlink001 after the cleaning,34,609.42,194814,98.552
+60,kerlink001 before the cleaning,34,609.35,194795,98.673
+60,network,34,584.48,193371,99.764
