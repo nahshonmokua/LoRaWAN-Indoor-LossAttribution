@@ -1,0 +1,27 @@
+quantity,value
+SF12 to SF7: attempts,2381563
+SF7 to SF10: attempts,764017
+SF12 to SF7: no frame,248886
+SF7 to SF10: no frame,2493
+SF12 to SF7: no frame (%),10.4505
+SF7 to SF10: no frame (%),0.3263
+SF12 to SF7: placed attempts without a frame,231775
+SF12 to SF7: placed attempts without a frame at SF7,645
+SF12 to SF7: placed attempts without a frame at SF8,2967
+SF12 to SF7: placed attempts without a frame at SF9,16989
+SF12 to SF7: placed attempts without a frame at SF10,33608
+SF12 to SF7: placed attempts without a frame at SF11,94464
+SF12 to SF7: placed attempts without a frame at SF12,83102
+SF7 to SF10: placed attempts without a frame,2074
+SF7 to SF10: placed attempts without a frame at SF7,1076
+SF7 to SF10: placed attempts without a frame at SF8,296
+SF7 to SF10: placed attempts without a frame at SF9,91
+SF7 to SF10: placed attempts without a frame at SF10,611
+positions predicted to send nothing (old schedule),3 6
+frames sent at those positions,6
+placed attempts without a frame at those positions,149542
+"largest |observed - predicted| spacing, old schedule (s)",0.1831
+attempt period (s),60.0481
+old schedule: placed attempts without a frame at the other positions,82233
+of them in runs of 6 or more,63841
+of them where kerlink001 missed the frame before or after,52271
