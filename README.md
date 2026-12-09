@@ -38,7 +38,7 @@ From the repository folder:
 python3.12 -m venv .venv && source .venv/bin/activate && python -m pip install -r requirements.txt
 python -m ipykernel install --user --name lorawan-loss-ledger --display-name "Python (LoRaWAN loss ledger)"
 bash get_data.sh    # the three dataset files (5.6 GB) into ../all_data_files/, checked by MD5
-bash run_all.sh     # the six notebooks in order, in place; about 5 min
+bash run_all.sh     # the six notebooks in order, in place; about 6 min
 ```
 
 The executed notebooks and the files in `Results/` hold the reported run, so the results can be read without running anything.
