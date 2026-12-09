@@ -38,10 +38,10 @@ From the repository folder:
 python3.12 -m venv .venv && source .venv/bin/activate && python -m pip install -r requirements.txt
 python -m ipykernel install --user --name lorawan-loss-ledger --display-name "Python (LoRaWAN loss ledger)"
 bash get_data.sh    # the three dataset files (5.6 GB) into ../all_data_files/, checked by MD5
-bash run_all.sh     # the six notebooks in order, in place; about 6 min
+bash run_all.sh     # the seven notebooks in order, in place; about 6 min
 ```
 
-The executed notebooks and the files in `Results/` hold the reported run, so the results can be read without running anything.
+The executed notebooks and the files in `Results/` and `Figures/` hold the reported run, so the results can be read without running anything.
 
 ## Data
 
@@ -65,12 +65,13 @@ Notebook 01 writes the frame table, `Data_Files/frames.parquet`: one row per fra
 | [`04_Attempts_Without_Frame`](04_Attempts_Without_Frame.ipynb) | Attempts that sent no frame by schedule and month, their place in the SF cycle, the timing against the duty cycle | `04_*.csv` |
 | [`05_CO2_and_Delivery`](05_CO2_and_Delivery.ipynb) | The cleaned file's CO<sub>2</sub> profiles, where their losses went, and kerlink001's reception against CO<sub>2</sub> with the device, hour, weekday and SF held fixed | `05_*.csv` |
 | [`06_Acknowledgments_and_Retransmissions`](06_Acknowledgments_and_Retransmissions.ipynb) | kerlink001's delay to the network server, the frames it misses against its own acknowledgments and the other devices' uplinks, frames stored late after a retransmission, and the runs of attempts without a frame against a model of the modem firmware | `06_*.csv` |
+| [`07_Figures`](07_Figures.ipynb) | The figures of the results, drawn from the result tables as vector PDFs at their printed width, with text of 8 pt or more | `07_*.csv`, `Figures/*.pdf` |
 
 [`loss_ledger.py`](loss_ledger.py) holds the shared code: the data files, the frame table, the reconstruction and the shared silences.
 
 ## Environment
 
-Python 3.12 with the packages of [`requirements.txt`](requirements.txt), on the kernel `lorawan-loss-ledger` (see the quick start).
+Python 3.12 with the packages of [`requirements.txt`](requirements.txt), on the kernel `lorawan-loss-ledger` (see the quick start). Notebook 07 draws its text in Arial and Times New Roman and stops if matplotlib does not find them; on Ubuntu they come with the package `ttf-mscorefonts-installer`.
 
 ## Origin of the method
 
