@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this code, cite it as below. The reconstruction method is the one of the thesis listed under references; for the measurements, cite the dataset and the data paper."
+type: software
+title: "Packet loss attribution in an indoor LoRaWAN deployment"
+authors:
+  - family-names: Obiri
+    given-names: Nahshon Mokua
+    affiliation: "University of Siegen"
+license: MIT
+keywords:
+  - LoRaWAN
+  - packet delivery ratio
+  - packet loss
+  - reliability
+  - indoor
+references:
+  - type: thesis
+    authors:
+      - family-names: Mworia
+        given-names: Vincent Mwenda
+    title: "Event-Conditioned Reliability Analysis of Indoor LoRaWAN Links Using Packet-Counter Reconstruction"
+    thesis-type: "Master's thesis"
+    institution:
+      name: "University of Siegen"
+    year: 2026
+    doi: 10.5281/zenodo.24127720
+  - type: software
+    authors:
+      - family-names: Mworia
+        given-names: Vincent Mwenda
+    title: "Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction"
+    repository-code: "https://github.com/vincentmworia/Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction"
+  - type: article
+    authors:
+      - family-names: Obiri
+        given-names: Nahshon Mokua
+      - family-names: Van Laerhoven
+        given-names: Kristof
+    title: "A Comprehensive Data Description for LoRaWAN Path Loss Measurements in an Indoor Office Setting: Effects of Environmental Factors"
+    journal: "IEEE Access"
+    volume: 13
+    start: 83148
+    end: 83170
+    year: 2025
+    doi: 10.1109/ACCESS.2025.3569164
+  - type: data
+    authors:
+      - family-names: Obiri
+        given-names: Nahshon Mokua
+      - family-names: Van Laerhoven
+        given-names: Kristof
+    title: "LoRaWAN Path Loss Measurements in an Indoor Office Setting including Environmental Factors/Conditions"
+    version: "4"
+    year: 2026
+    doi: 10.5281/zenodo.23496955
+    license: CC-BY-4.0
+  - type: data
+    authors:
+      - family-names: Obiri
+        given-names: Nahshon Mokua
+      - family-names: Van Laerhoven
+        given-names: Kristof
+    title: "LoRaWAN Path Loss Measurements in an Indoor Office Setting including Environmental Factors/Conditions"
+    version: "3"
+    year: 2026
+    doi: 10.5281/zenodo.23127026
+    license: CC-BY-4.0
