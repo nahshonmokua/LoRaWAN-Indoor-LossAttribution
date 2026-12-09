@@ -1,10 +1,10 @@
 quantity,value
 attempt period (s),60.0481
 kerlink001 delay: frames,1022504.0
-kerlink001 delay: median (s),0.0325
-kerlink001 delay: 99 % (s),0.0623
-kerlink001 delay: 99.9 % (s),0.1408
-kerlink001 delay: over 0.2 s (%),0.0447
+kerlink001 delay: median (ms),32.4863
+kerlink001 delay: 99 % (ms),62.273
+kerlink001 delay: 99.9 % (ms),140.7593
+kerlink001 delay: over 200 ms (%),0.0447
 kerlink001 delay: over 1.2 s (%),0.0006
 "ED0-ED4, community gateway received: all: frames",1670113.0
 "ED0-ED4, community gateway received: overlap an RX1 acknowledgment: frames",33179.0
