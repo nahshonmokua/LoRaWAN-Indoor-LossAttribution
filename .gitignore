@@ -1,0 +1,17 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Downloaded data (get_data.sh), not versioned
+Data_Files/
