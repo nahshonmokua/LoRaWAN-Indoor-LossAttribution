@@ -1,0 +1,7 @@
+device,frames,received by a community gateway (%),community only (%),stored 6 to 12 s late (%),community only or late (%),"late frames, first transmission under an acknowledgment (%)",frames on time under an acknowledgment (%)
+ED0,351371,74.8,0.944,0.304,1.248,52.434,1.866
+ED1,348521,84.256,1.272,0.238,1.51,63.329,2.22
+ED2,351545,49.189,0.69,0.747,1.437,62.476,2.269
+ED3,347745,85.818,1.681,0.236,1.916,62.393,3.416
+ED4,347701,55.609,1.124,0.659,1.783,52.836,3.437
+ED5,357097,0.007,0.0,1.952,1.952,57.108,2.73

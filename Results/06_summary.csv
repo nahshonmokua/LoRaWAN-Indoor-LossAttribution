@@ -1,0 +1,53 @@
+quantity,value
+attempt period (s),60.0481
+kerlink001 delay: frames,1022504.0
+kerlink001 delay: median (s),0.0325
+kerlink001 delay: 99 % (s),0.0623
+kerlink001 delay: 99.9 % (s),0.1408
+kerlink001 delay: over 0.2 s (%),0.0447
+kerlink001 delay: over 1.2 s (%),0.0006
+"ED0-ED4, community gateway received: all: frames",1670113.0
+"ED0-ED4, community gateway received: overlap an RX1 acknowledgment: frames",33179.0
+"ED0-ED4, community gateway received: overlap an RX2 acknowledgment: frames",35345.0
+"ED0-ED4, community gateway received: overlap either acknowledgment: frames",60721.0
+"ED0-ED4, community gateway received: overlap another device's uplink: frames",86925.0
+"ED0-ED4, community gateway received: overlap neither an acknowledgment nor an uplink: frames",1524192.0
+"ED0-ED4, community gateway received: all: kerlink001 missed (%)",1.77
+"ED0-ED4, community gateway received: overlap an RX1 acknowledgment: kerlink001 missed (%)",54.568
+"ED0-ED4, community gateway received: overlap an RX2 acknowledgment: kerlink001 missed (%)",23.31
+"ED0-ED4, community gateway received: overlap either acknowledgment: kerlink001 missed (%)",35.143
+"ED0-ED4, community gateway received: overlap another device's uplink: kerlink001 missed (%)",2.155
+"ED0-ED4, community gateway received: overlap neither an acknowledgment nor an uplink: kerlink001 missed (%)",0.45
+frames kerlink001 missed that overlap: RX1 acknowledgment (%),61.26
+frames kerlink001 missed that overlap: either acknowledgment (%),72.2
+"frames kerlink001 missed that overlap: another device's uplink, no acknowledgment (%)",4.57
+frames kerlink001 missed that overlap: none of these (%),23.23
+"late frames, first transmission under an acknowledgment of kerlink001 (%)",57.71
+frames on time under an acknowledgment of kerlink001 (%),2.65
+"frames with one attempt and one frame on either side, SF7-SF10",2103980.0
+of them stored 6 to 12 s late,14604.0
+of them on time (within 1 s),2066513.0
+"ED0: community only or late, SF7-SF10 (%)",1.248
+"ED1: community only or late, SF7-SF10 (%)",1.51
+"ED2: community only or late, SF7-SF10 (%)",1.437
+"ED3: community only or late, SF7-SF10 (%)",1.916
+"ED4: community only or late, SF7-SF10 (%)",1.783
+"ED5: community only or late, SF7-SF10 (%)",1.952
+attempts without a frame between frames with consecutive counters,233849.0
+of them in runs the model predicts,227763.0
+"SF12 to SF7, frame before received by community gateways only: 1 transmission (% of steps)",71.024
+"SF12 to SF7, frame before received by community gateways only: 2 to 7 transmissions (% of steps)",5.114
+"SF12 to SF7, frame before received by community gateways only: 8 transmissions (% of steps)",20.524
+"SF12 to SF7, frame before received by community gateways only: not predicted (% of steps)",3.338
+"SF12 to SF7, frame before received by kerlink001: 1 transmission (% of steps)",99.305
+"SF12 to SF7, frame before received by kerlink001: 2 to 7 transmissions (% of steps)",0.562
+"SF12 to SF7, frame before received by kerlink001: 8 transmissions (% of steps)",0.104
+"SF12 to SF7, frame before received by kerlink001: not predicted (% of steps)",0.03
+"SF7 to SF10, frame before received by community gateways only: 1 transmission (% of steps)",98.357
+"SF7 to SF10, frame before received by community gateways only: 2 to 7 transmissions (% of steps)",1.188
+"SF7 to SF10, frame before received by community gateways only: 8 transmissions (% of steps)",0.257
+"SF7 to SF10, frame before received by community gateways only: not predicted (% of steps)",0.198
+"SF7 to SF10, frame before received by kerlink001: 1 transmission (% of steps)",99.917
+"SF7 to SF10, frame before received by kerlink001: 2 to 7 transmissions (% of steps)",0.041
+"SF7 to SF10, frame before received by kerlink001: 8 transmissions (% of steps)",0.003
+"SF7 to SF10, frame before received by kerlink001: not predicted (% of steps)",0.039

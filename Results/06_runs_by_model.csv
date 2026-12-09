@@ -1,0 +1,17 @@
+schedule,frame before,transmissions,steps,attempts_without_frame,share of steps (%)
+SF12 to SF7,received by community gateways only,1 transmission,18320,239,71.024
+SF12 to SF7,received by community gateways only,2 to 7 transmissions,1319,5422,5.114
+SF12 to SF7,received by community gateways only,8 transmissions,5294,47892,20.524
+SF12 to SF7,received by community gateways only,not predicted,861,3738,3.338
+SF12 to SF7,received by kerlink001,1 transmission,1972255,137255,99.305
+SF12 to SF7,received by kerlink001,2 to 7 transmissions,11153,20068,0.562
+SF12 to SF7,received by kerlink001,8 transmissions,2062,15400,0.104
+SF12 to SF7,received by kerlink001,not predicted,592,1761,0.03
+SF7 to SF10,received by community gateways only,1 transmission,4969,0,98.357
+SF7 to SF10,received by community gateways only,2 to 7 transmissions,60,249,1.188
+SF7 to SF10,received by community gateways only,8 transmissions,13,39,0.257
+SF7 to SF10,received by community gateways only,not predicted,10,45,0.198
+SF7 to SF10,received by kerlink001,1 transmission,676322,0,99.917
+SF7 to SF10,received by kerlink001,2 to 7 transmissions,280,1145,0.041
+SF7 to SF10,received by kerlink001,8 transmissions,18,54,0.003
+SF7 to SF10,received by kerlink001,not predicted,265,542,0.039
