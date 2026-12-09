@@ -1,0 +1,9 @@
+class,attempts,% of attempts,% of frames transmitted
+no frame sent,251379,7.9914,
+"stored via kerlink001, kept by the cleaning",2660268,84.5706,91.916
+"stored via kerlink001, removed by the cleaning",3358,0.1068,0.116
+"stored via community gateways only, kerlink001 silent",1304,0.0415,0.0451
+"stored via community gateways only, lost on the link to kerlink001",29571,0.9401,1.0217
+"not stored, network silence",199442,6.3403,6.891
+"not stored, kerlink001 silence",7,0.0002,0.0002
+"not stored, lost on every link",288,0.0092,0.01

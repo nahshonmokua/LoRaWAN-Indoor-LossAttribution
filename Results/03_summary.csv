@@ -1,0 +1,31 @@
+quantity,value
+ledger: no frame sent,251379.0
+"ledger: stored via kerlink001, kept by the cleaning",2660268.0
+"ledger: stored via kerlink001, removed by the cleaning",3358.0
+"ledger: stored via community gateways only, kerlink001 silent",1304.0
+"ledger: stored via community gateways only, lost on the link to kerlink001",29571.0
+"ledger: not stored, network silence",199442.0
+"ledger: not stored, kerlink001 silence",7.0
+"ledger: not stored, lost on every link",288.0
+ledger: attempts,3145617.0
+ledger: frames transmitted,2894238.0
+frames before the first stored frame of a later session,121.0
+"PDR: cleaned file, per attempt (%)",84.5706
+"PDR: cleaned file, per frame (%)",91.916
+"PDR: cleaned file, outside silences (%)",98.7668
+"PDR: link to kerlink001, outside silences (%)",98.8914
+"PDR: network, outside network silences (%)",99.9891
+frames received by community gateways per hour outside kerlink001 silences,205.44
+kerlink001 silences located: nothing stored,74.0
+kerlink001 silences located: partly,4.0
+kerlink001 silences located: kerlink001 only,2.0
+kerlink001 silences located: kerlink001 only (h),10.94
+kerlink001 silences located: nothing stored (h),589.24
+kerlink001 silences located: partly (h),27.97
+cleaned file: silences by database time,84.0
+cleaned file: silences by reception time,80.0
+cleaned file: reception-time silences split by late writes,4.0
+cleaned file: write delay median (s),0.0271
+cleaned file: write delay maximum (s),905.6
+cleaned file: frames written more than 1 min after reception,40.0
+reception-time silences matched one to one with kerlink001's record before the cleaning,80.0
