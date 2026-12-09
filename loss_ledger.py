@@ -62,7 +62,8 @@ def schedule_sf(p, new):
 
 def build_frames(raw):
     """One row per frame: when the network received it, its counters, settings and CO2, the gateways that received it, the rows
-    of the raw export that store it, and whether Zenodo v4 file 1 (kerlink001, before the cleaning) and file 3 (after it) hold it."""
+    of the raw export that store it, and whether Zenodo v4 file 1 (kerlink001, before the cleaning) and file 3 (after it) hold it,
+    with the database time of its row in file 3, the clock of that file."""
     gw = raw[[f"gw{i}" for i in range(4)]]
     raw = raw.assign(by_kerlink=gw.eq(GATEWAY).any(axis=1), by_community=(gw.notna() & gw.ne(GATEWAY)).any(axis=1))
     key = ["device", "session_key", "f"]
@@ -93,11 +94,11 @@ def build_frames(raw):
                        "db_time": pd.to_datetime(cl["time"], utc=True, format="mixed")})
     hit = raw[["device", "f", "db_time", "session_key"]].drop_duplicates().merge(cl, on=["device", "f", "db_time"])
     assert len(hit) == len(cl)                                                   # every cleaned row is one copy of one frame
-    rows = hit.groupby(key).size().rename("cleaned_rows").reset_index()
+    rows = hit.groupby(key).agg(cleaned_rows=("db_time", "size"), cleaned_time=("db_time", "min")).reset_index()
     frames = frames.merge(rows, on=key, how="left")
     frames["cleaned_rows"] = frames["cleaned_rows"].fillna(0).astype("int64")
     columns = ["device", "session", "f", "received_at", "p", "sf", "freq", "toa", "co2", "copies", "by_kerlink",
-               "by_community", "kerlink", "cleaned_rows", "modem_text", "new_schedule"]
+               "by_community", "kerlink", "cleaned_rows", "cleaned_time", "modem_text", "new_schedule"]
     return frames[columns].sort_values(["device", "session", "f"]).reset_index(drop=True)
 
 
