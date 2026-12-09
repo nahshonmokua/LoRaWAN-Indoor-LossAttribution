@@ -1,9 +1,9 @@
 #!/bin/bash
-# Runs the five notebooks in order on the kernel lorawan-loss-ledger and writes the executed cells in place.
+# Runs the six notebooks in order on the kernel lorawan-loss-ledger and writes the executed cells in place.
 # Notebook 01 builds the frame table (Data_Files/frames.parquet) that the others read.
 set -e
 cd "$(dirname "$0")"
-for nb in 01_*.ipynb 02_*.ipynb 03_*.ipynb 04_*.ipynb 05_*.ipynb; do
+for nb in 01_*.ipynb 02_*.ipynb 03_*.ipynb 04_*.ipynb 05_*.ipynb 06_*.ipynb; do
     echo "$(date '+%F %T')  $nb"
     python - "$nb" <<'PY'
 import sys, nbformat
