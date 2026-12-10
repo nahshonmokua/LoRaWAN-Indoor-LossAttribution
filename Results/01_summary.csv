@@ -15,6 +15,7 @@ v4 file 1: frames: those of the raw export that kerlink001 received,2663626.0
 v4 file 3: rows,2660274.0
 v4 file 3: frames,2660268.0
 v4 file 3: frames held twice,6.0
+v4 file 3: frames whose five sensor readings equal those of the frame table,2660268.0
 cleaning: kerlink001 frames removed,3358.0
 modem text: frames whose payload holds the modem's command text,28.0
 modem text: of these in v4 file 1,26.0
