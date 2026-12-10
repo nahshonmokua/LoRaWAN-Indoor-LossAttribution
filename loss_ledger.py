@@ -128,6 +128,22 @@ def steps(frames, received):
     return out
 
 
+def placed_missing(frames, received):
+    """One row per frame that a record lacks between two of its received frames of a session, placed in time between them:
+    the k-th of n missing frames at start + (end - start) * k / (n + 1). Columns: at (the index of the later received frame),
+    device, new_schedule and time."""
+    st = steps(frames, received)
+    s = st[st["missing"] > 0]
+    n = s["missing"].to_numpy()
+    at = np.repeat(s.index.to_numpy(), n)
+    k = np.arange(n.sum()) - np.repeat(np.cumsum(n) - n, n) + 1                # 1 to n within each interval
+    ns = lambda t: t.dt.tz_convert(None).to_numpy(dtype="datetime64[ns]").astype("int64")
+    a, b = np.repeat(ns(s["prev_time"]), n), np.repeat(ns(frames.loc[s.index, "received_at"]), n)
+    t = a + np.round((b - a) * (k / np.repeat(n + 1, n))).astype("int64")
+    return pd.DataFrame({"at": at, "device": frames.loc[at, "device"].to_numpy(),
+                         "new_schedule": frames.loc[at, "new_schedule"].to_numpy(), "time": pd.to_datetime(t, unit="ns", utc=True)})
+
+
 def dropped(frames):
     """Attempts that sent no frame, between consecutive frames of a session that carry the packet counter: delta p - delta f,
     booked to the later frame (attempts before a session's first frame are not counted)."""

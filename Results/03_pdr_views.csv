@@ -1,6 +1,6 @@
 view,delivered,out of,denominator,PDR (%)
 "cleaned file, per attempt",2660268,3145617,every attempt,84.5706
 "cleaned file, per frame",2660268,2894238,every frame transmitted,91.916
-"cleaned file, outside silences",2660268,2693485,frames outside kerlink001 and network silences,98.7668
-"link to kerlink001, outside silences",2663626,2693485,frames outside kerlink001 and network silences,98.8914
-"network, outside network silences",2694501,2694796,frames outside network silences,99.9891
+"cleaned file, outside silences",2660268,2693644,frames outside kerlink001 and network silences,98.7609
+"link to kerlink001, outside silences",2663626,2693644,frames outside kerlink001 and network silences,98.8856
+"network, outside network silences",2694501,2695264,frames outside network silences,99.9717

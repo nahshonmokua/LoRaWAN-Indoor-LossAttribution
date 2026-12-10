@@ -4,17 +4,17 @@ ledger: no frame sent,251379.0
 "ledger: stored via kerlink001, removed by the cleaning",3358.0
 "ledger: stored via community gateways only, kerlink001 silent",1304.0
 "ledger: stored via community gateways only, lost on the link to kerlink001",29571.0
-"ledger: not stored, network silence",199442.0
-"ledger: not stored, kerlink001 silence",7.0
-"ledger: not stored, lost on every link",288.0
+"ledger: not stored, network silence",198974.0
+"ledger: not stored, kerlink001 silence",316.0
+"ledger: not stored, lost on every link",447.0
 ledger: attempts,3145617.0
 ledger: frames transmitted,2894238.0
 frames before the first stored frame of a later session,121.0
 "PDR: cleaned file, per attempt (%)",84.5706
 "PDR: cleaned file, per frame (%)",91.916
-"PDR: cleaned file, outside silences (%)",98.7668
-"PDR: link to kerlink001, outside silences (%)",98.8914
-"PDR: network, outside network silences (%)",99.9891
+"PDR: cleaned file, outside silences (%)",98.7609
+"PDR: link to kerlink001, outside silences (%)",98.8856
+"PDR: network, outside network silences (%)",99.9717
 frames received by community gateways per hour outside kerlink001 silences,205.44
 kerlink001 silences located: nothing stored,74.0
 kerlink001 silences located: partly,4.0
