@@ -1,54 +1,62 @@
 quantity,value
-frames in the models,2689455.0
-kerlink001 received (%),98.9014
-"the cleaning kept, of those kerlink001 received (%)",99.8781
-the cleaned file holds (%),98.7808
-"missed by kerlink001, lowest month (%)",0.4092
-"missed by kerlink001, highest month (%)",1.5081
-"received by a community gateway, ED0 to ED4, lowest month (%)",28.1692
-"received by a community gateway, ED0 to ED4, highest month (%)",95.0753
-OR per IQR of co2: kerlink001 received the frame; nothing else,0.9379
+frames,2689455.0
+frames of ED0 to ED4 that a community gateway received,1667948.0
+of them missed by kerlink001,29530.0
+"kerlink001 received, of those (%)",98.2296
+frames that kerlink001 received,2659908.0
+of them removed by the cleaning,3242.0
+"the cleaning kept, of those (%)",99.8781
+"the cleaned file holds, of the frames (%)",98.7808
+"received by a community gateway (%), lowest month (%)",28.1692
+"received by a community gateway (%), highest month (%)",94.9994
+"not received by kerlink001 (%), lowest month (%)",0.4915
+"not received by kerlink001 (%), highest month (%)",1.8178
+"not received by kerlink001, of those a community gateway received (%), lowest month (%)",1.3609
+"not received by kerlink001, of those a community gateway received (%), highest month (%)",2.1469
+not received by kerlink001 (%): correlation over the months with the share a community gateway received,0.8709
+"not received by kerlink001, of those a community gateway received (%): correlation over the months with the share a community gateway received",0.095
+OR per IQR of co2: kerlink001 received the frame; nothing else,1.0273
 OR per IQR of co2: the cleaning kept the frame; nothing else,0.5378
 OR per IQR of co2: the cleaned file holds the frame; nothing else,0.8253
-"OR per IQR of co2: kerlink001 received the frame; device, hour, weekday, SF",0.9748
+"OR per IQR of co2: kerlink001 received the frame; device, hour, weekday, SF",1.0354
 "OR per IQR of co2: the cleaning kept the frame; device, hour, weekday, SF",0.5176
 "OR per IQR of co2: the cleaned file holds the frame; device, hour, weekday, SF",0.8436
-"OR per IQR of co2: kerlink001 received the frame; device, hour, weekday, SF, month",1.0409
+"OR per IQR of co2: kerlink001 received the frame; device, hour, weekday, SF, month",1.0379
 "OR per IQR of co2: the cleaning kept the frame; device, hour, weekday, SF, month",0.4926
 "OR per IQR of co2: the cleaned file holds the frame; device, hour, weekday, SF, month",0.8826
-OR per IQR of pm25: kerlink001 received the frame; nothing else,1.0579
+OR per IQR of pm25: kerlink001 received the frame; nothing else,1.0129
 OR per IQR of pm25: the cleaning kept the frame; nothing else,0.6709
 OR per IQR of pm25: the cleaned file holds the frame; nothing else,0.9102
-"OR per IQR of pm25: kerlink001 received the frame; device, hour, weekday, SF",0.981
+"OR per IQR of pm25: kerlink001 received the frame; device, hour, weekday, SF",0.9918
 "OR per IQR of pm25: the cleaning kept the frame; device, hour, weekday, SF",0.6912
 "OR per IQR of pm25: the cleaned file holds the frame; device, hour, weekday, SF",0.8635
-"OR per IQR of pm25: kerlink001 received the frame; device, hour, weekday, SF, month",0.999
+"OR per IQR of pm25: kerlink001 received the frame; device, hour, weekday, SF, month",1.0013
 "OR per IQR of pm25: the cleaning kept the frame; device, hour, weekday, SF, month",0.7006
 "OR per IQR of pm25: the cleaned file holds the frame; device, hour, weekday, SF, month",0.8708
-OR per IQR of temperature: kerlink001 received the frame; nothing else,1.1626
+OR per IQR of temperature: kerlink001 received the frame; nothing else,1.0122
 OR per IQR of temperature: the cleaning kept the frame; nothing else,1.2226
 OR per IQR of temperature: the cleaned file holds the frame; nothing else,1.1686
-"OR per IQR of temperature: kerlink001 received the frame; device, hour, weekday, SF",1.2103
+"OR per IQR of temperature: kerlink001 received the frame; device, hour, weekday, SF",0.9864
 "OR per IQR of temperature: the cleaning kept the frame; device, hour, weekday, SF",1.3079
 "OR per IQR of temperature: the cleaned file holds the frame; device, hour, weekday, SF",1.2232
-"OR per IQR of temperature: kerlink001 received the frame; device, hour, weekday, SF, month",1.081
+"OR per IQR of temperature: kerlink001 received the frame; device, hour, weekday, SF, month",0.9689
 "OR per IQR of temperature: the cleaning kept the frame; device, hour, weekday, SF, month",0.6539
 "OR per IQR of temperature: the cleaned file holds the frame; device, hour, weekday, SF, month",1.0377
-OR per IQR of humidity: kerlink001 received the frame; nothing else,1.1443
+OR per IQR of humidity: kerlink001 received the frame; nothing else,1.1161
 OR per IQR of humidity: the cleaning kept the frame; nothing else,0.5003
 OR per IQR of humidity: the cleaned file holds the frame; nothing else,1.0533
-"OR per IQR of humidity: kerlink001 received the frame; device, hour, weekday, SF",1.0458
+"OR per IQR of humidity: kerlink001 received the frame; device, hour, weekday, SF",1.1348
 "OR per IQR of humidity: the cleaning kept the frame; device, hour, weekday, SF",0.4937
 "OR per IQR of humidity: the cleaned file holds the frame; device, hour, weekday, SF",0.9682
-"OR per IQR of humidity: kerlink001 received the frame; device, hour, weekday, SF, month",1.0427
+"OR per IQR of humidity: kerlink001 received the frame; device, hour, weekday, SF, month",1.155
 "OR per IQR of humidity: the cleaning kept the frame; device, hour, weekday, SF, month",0.2693
 "OR per IQR of humidity: the cleaned file holds the frame; device, hour, weekday, SF, month",0.9106
-OR per IQR of pressure: kerlink001 received the frame; nothing else,0.9154
+OR per IQR of pressure: kerlink001 received the frame; nothing else,0.9559
 OR per IQR of pressure: the cleaning kept the frame; nothing else,1.4781
 OR per IQR of pressure: the cleaned file holds the frame; nothing else,0.964
-"OR per IQR of pressure: kerlink001 received the frame; device, hour, weekday, SF",0.9326
+"OR per IQR of pressure: kerlink001 received the frame; device, hour, weekday, SF",0.9684
 "OR per IQR of pressure: the cleaning kept the frame; device, hour, weekday, SF",1.3932
 "OR per IQR of pressure: the cleaned file holds the frame; device, hour, weekday, SF",0.9778
-"OR per IQR of pressure: kerlink001 received the frame; device, hour, weekday, SF, month",0.9656
+"OR per IQR of pressure: kerlink001 received the frame; device, hour, weekday, SF, month",0.9698
 "OR per IQR of pressure: the cleaning kept the frame; device, hour, weekday, SF, month",1.4598
 "OR per IQR of pressure: the cleaned file holds the frame; device, hour, weekday, SF, month",1.0179

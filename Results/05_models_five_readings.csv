@@ -1,9 +1,9 @@
 reading,outcome,held fixed,odds ratio per IQR,95 % low,95 % high,p
-co2,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",1.014068,0.960156,1.071007,0.616224
-pm25,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",0.9733,0.959783,0.987007,0.000149
-temperature,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",1.241449,1.123755,1.371468,2.1e-05
-humidity,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",1.086915,0.965892,1.223101,0.166418
-pressure,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",0.94998,0.889856,1.014166,0.123971
+co2,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",1.037806,0.984451,1.094054,0.168189
+pm25,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",0.997328,0.958205,1.038049,0.895739
+temperature,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",1.025909,0.935952,1.124513,0.584852
+humidity,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",1.132451,1.016771,1.261293,0.023664
+pressure,kerlink001 received the frame,"device, hour, weekday, SF, the other four readings",0.969816,0.913559,1.029538,0.314787
 co2,the cleaning kept the frame,"device, hour, weekday, SF, the other four readings",0.494166,0.441215,0.553472,0.0
 pm25,the cleaning kept the frame,"device, hour, weekday, SF, the other four readings",0.659742,0.586227,0.742476,0.0
 temperature,the cleaning kept the frame,"device, hour, weekday, SF, the other four readings",0.817174,0.419903,1.590305,0.552284
@@ -14,11 +14,11 @@ pm25,the cleaned file holds the frame,"device, hour, weekday, SF, the other four
 temperature,the cleaned file holds the frame,"device, hour, weekday, SF, the other four readings",1.212117,1.087743,1.350712,0.000497
 humidity,the cleaned file holds the frame,"device, hour, weekday, SF, the other four readings",1.014396,0.891522,1.154206,0.828228
 pressure,the cleaned file holds the frame,"device, hour, weekday, SF, the other four readings",1.041104,0.936251,1.157698,0.457026
-co2,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.033022,0.97264,1.097153,0.290398
-pm25,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",0.997718,0.956695,1.0405,0.915077
-temperature,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.134533,0.957058,1.344918,0.145864
-humidity,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.089694,0.862775,1.376296,0.470896
-pressure,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",0.963926,0.897855,1.03486,0.310512
+co2,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.02312,0.963654,1.086256,0.454362
+pm25,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.001713,0.959388,1.045905,0.938066
+temperature,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.064091,0.905311,1.250719,0.451175
+humidity,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",1.1749,0.954482,1.446219,0.128378
+pressure,kerlink001 received the frame,"device, hour, weekday, SF, month, the other four readings",0.976743,0.912494,1.045516,0.497873
 co2,the cleaning kept the frame,"device, hour, weekday, SF, month, the other four readings",0.54428,0.478524,0.619072,0.0
 pm25,the cleaning kept the frame,"device, hour, weekday, SF, month, the other four readings",0.67694,0.606904,0.755058,0.0
 temperature,the cleaning kept the frame,"device, hour, weekday, SF, month, the other four readings",0.224008,0.11566,0.433854,9e-06
