@@ -65,7 +65,7 @@ Notebook 01 writes the frame table, `Data_Files/frames.parquet`: one row per fra
 | [`04_Attempts_Without_Frame`](04_Attempts_Without_Frame.ipynb) | Attempts that sent no frame by schedule and month, their place in the SF cycle, the timing against the duty cycle | `04_*.csv` |
 | [`05_Environment_and_Delivery`](05_Environment_and_Delivery.ipynb) | The five sensor readings against kerlink001's reception on the frames that a community gateway received, the cleaning, and the cleaned file: logistic models per interquartile range with the device, hour, weekday, SF and month held fixed, the five readings together, the highest against the lowest fifth, and the community gateways' reception by month | `05_*.csv` |
 | [`06_Acknowledgments_and_Retransmissions`](06_Acknowledgments_and_Retransmissions.ipynb) | kerlink001's delay to the network server, the frames it misses against its own acknowledgments and the other devices' uplinks, frames stored late after a retransmission, and the runs of attempts without a frame against a model of the modem firmware | `06_*.csv` |
-| [`07_Figures`](07_Figures.ipynb) | The figures of the results, drawn from the result tables as vector PDFs at their printed width, with text of 8 pt or more | `07_*.csv`, `Figures/*.pdf` |
+| [`07_Figures`](07_Figures.ipynb) | Three figures as vector PDFs at their printed width, with text of 8 pt or more: an example of a shared silence, the year by device and day (the attempts refused by the modem and the frames not stored), and the refused attempts by position in the SF cycle | `07_*.csv`, `Figures/*.pdf` |
 
 [`loss_ledger.py`](loss_ledger.py) holds the shared code: the data files, the frame table, the reconstruction and the shared silences.
 
