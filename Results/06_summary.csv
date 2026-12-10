@@ -51,3 +51,36 @@ of them in runs the model predicts,227763.0
 "SF7 to SF10, frame before received by kerlink001: 2 to 7 transmissions (% of steps)",0.041
 "SF7 to SF10, frame before received by kerlink001: 8 transmissions (% of steps)",0.003
 "SF7 to SF10, frame before received by kerlink001: not predicted (% of steps)",0.039
+"silences, other, SF12 to SF7: silences",62.0
+"silences, other, SF12 to SF7: hours",365.0691
+"silences, other, SF12 to SF7: share of the silent time (%)",60.2107
+"silences, other, SF12 to SF7: attempts across",131695.0
+"silences, other, SF12 to SF7: refused across (%)",9.9442
+"silences, other, SF12 to SF7: refused in the day before and after (%)",10.1212
+"silences, inside a bridged kerlink001 silence, SF12 to SF7: silences",40.0
+"silences, inside a bridged kerlink001 silence, SF12 to SF7: hours",17.0839
+"silences, inside a bridged kerlink001 silence, SF12 to SF7: share of the silent time (%)",2.8177
+"silences, inside a bridged kerlink001 silence, SF12 to SF7: attempts across",7041.0
+"silences, inside a bridged kerlink001 silence, SF12 to SF7: refused across (%)",71.4813
+"silences, inside a bridged kerlink001 silence, SF12 to SF7: refused in the day before and after (%)",10.4371
+"silences, other, -: silences",1.0
+"silences, other, -: hours",1.9818
+"silences, other, -: share of the silent time (%)",0.3269
+"silences, other, -: attempts across",0.0
+"silences, other, -: refused across (%)",
+"silences, other, -: refused in the day before and after (%)",
+"silences, other, SF7 to SF10: silences",11.0
+"silences, other, SF7 to SF10: hours",222.1841
+"silences, other, SF7 to SF10: share of the silent time (%)",36.6448
+"silences, other, SF7 to SF10: attempts across",79907.0
+"silences, other, SF7 to SF10: refused across (%)",0.5031
+"silences, other, SF7 to SF10: refused in the day before and after (%)",0.2892
+silences in the group other with a device across,73.0
+their share of the silent time (%),96.8555
+kerlink001 silences bridged by the community gateways,6.0
+their hours,38.91
+attempts inside them,6736.0
+refused inside them (%),76.5291
+"silences of at least 1 h in the group other, with a device across",31.0
+"their refused minus the day before and after, smallest (points)",-3.463
+"their refused minus the day before and after, largest (points)",6.5687
