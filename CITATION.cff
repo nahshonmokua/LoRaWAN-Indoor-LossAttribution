@@ -7,6 +7,7 @@ authors:
     given-names: Nahshon Mokua
     affiliation: "University of Siegen"
 license: MIT
+repository-code: "https://github.com/nahshonmokua/LoRaWAN-Indoor-LossAttribution"
 keywords:
   - LoRaWAN
   - packet delivery ratio
