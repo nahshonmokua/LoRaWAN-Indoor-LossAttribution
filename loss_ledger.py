@@ -22,14 +22,15 @@ START, END = pd.Timestamp("2024-10-01", tz="UTC"), pd.Timestamp("2025-10-01", tz
 GATEWAY = "kerlink001"
 SLOTS = [f"uplink_message_rx_metadata_{i}_gateway_ids_gateway_id" for i in range(4)]
 THRESHOLD = 4                                                # minutes of silence of all six devices that make a shared silence
+READINGS = ["co2", "pm25", "temperature", "humidity", "pressure"]   # the sensor readings in each payload: ppm, ug/m3, degC, % RH, hPa
 
 RAW_COLUMNS = {"time": "db_time", "received_at": "received_at", "end_device_ids_device_id": "device",
                "uplink_message_session_key_id": "session_key", "uplink_message_f_cnt": "f",
                "uplink_message_decoded_payload_packetCount": "p", "uplink_message_confirmed": "confirmed",
                "uplink_message_f_port": "port", "uplink_message_frm_payload": "payload",
                "uplink_message_settings_data_rate_lora_spreading_factor": "sf", "uplink_message_settings_frequency": "freq",
-               "uplink_message_consumed_airtime": "toa", "uplink_message_decoded_payload_co2": "co2",
-               "uplink_message_received_at": "ns_received_at",
+               "uplink_message_consumed_airtime": "toa", "uplink_message_received_at": "ns_received_at",
+               **{f"uplink_message_decoded_payload_{r}": r for r in READINGS},
                **{slot: f"gw{i}" for i, slot in enumerate(SLOTS)},
                **{f"uplink_message_rx_metadata_{i}_time": f"gt{i}" for i in range(3)}}   # slot 3 has no time in the export
 
@@ -45,6 +46,7 @@ def read_raw():
     raw["f"] = raw["f"].fillna(0).astype("int64")
     raw["toa"] = raw["toa"].str.rstrip("s").astype(float)
     raw["freq"] = raw["freq"] / 1e6
+    raw["pressure"] = (raw["pressure"] + 655.36).round(2)   # the sketch sends hPa x 100 in 16 bits: the decoded value is hPa - 655.36
     return raw.reset_index(drop=True)
 
 
@@ -63,10 +65,11 @@ def schedule_sf(p, new):
 
 
 def build_frames(raw):
-    """One row per frame: when the network received it, its counters, settings and CO2, the gateways that received it, the rows
-    of the raw export that store it, and whether Zenodo v4 file 1 (kerlink001, before the cleaning) and file 3 (after it) hold it,
-    with the database time of its row in file 3, the clock of that file. Two more times: the network server's time of the first
-    copy it received (ns_received_at) and kerlink001's own clock at reception (kerlink_time; the community gateways give none)."""
+    """One row per frame: when the network received it, its counters, settings and sensor readings, the gateways that received it,
+    the rows of the raw export that store it, and whether Zenodo v4 file 1 (kerlink001, before the cleaning) and file 3 (after it)
+    hold it, with the database time of its row in file 3, the clock of that file. Two more times: the network server's time of the
+    first copy it received (ns_received_at) and kerlink001's own clock at reception (kerlink_time; the community gateways give
+    none)."""
     gw = raw[[f"gw{i}" for i in range(4)]]
     kerlink_time = raw["gt0"].where(gw["gw0"].eq(GATEWAY))
     for i in (1, 2):
@@ -80,9 +83,9 @@ def build_frames(raw):
     frames = g.agg(received_at=("received_at", "first"), ns_received_at=("ns_received_at", "first"),
                    kerlink_time=("kerlink_time", "max"), copies=("received_at", "size"), by_kerlink=("by_kerlink", "max"),
                    by_community=("by_community", "max"), p=("p", "first"), sf=("sf", "first"), freq=("freq", "first"),
-                   toa=("toa", "first"), co2=("co2", "first"), payload=("payload", "first")).reset_index()
+                   toa=("toa", "first"), payload=("payload", "first"), **{r: (r, "first") for r in READINGS}).reset_index()
     frames["modem_text"] = modem_text(frames["payload"])
-    frames.loc[frames["modem_text"], ["p", "co2"]] = np.nan                     # neither counter nor sensor values in these frames
+    frames.loc[frames["modem_text"], ["p"] + READINGS] = np.nan                 # neither counter nor sensor values in these frames
     # sessions numbered per device in the order they began
     first = frames.groupby(["device", "session_key"])["received_at"].min().reset_index()
     first["session"] = first.sort_values("received_at").groupby("device").cumcount()
@@ -106,7 +109,7 @@ def build_frames(raw):
     rows = hit.groupby(key).agg(cleaned_rows=("db_time", "size"), cleaned_time=("db_time", "min")).reset_index()
     frames = frames.merge(rows, on=key, how="left")
     frames["cleaned_rows"] = frames["cleaned_rows"].fillna(0).astype("int64")
-    columns = ["device", "session", "f", "received_at", "ns_received_at", "kerlink_time", "p", "sf", "freq", "toa", "co2",
+    columns = ["device", "session", "f", "received_at", "ns_received_at", "kerlink_time", "p", "sf", "freq", "toa"] + READINGS + [
                "copies", "by_kerlink", "by_community", "kerlink", "cleaned_rows", "cleaned_time", "modem_text", "new_schedule"]
     return frames[columns].sort_values(["device", "session", "f"]).reset_index(drop=True)
 
