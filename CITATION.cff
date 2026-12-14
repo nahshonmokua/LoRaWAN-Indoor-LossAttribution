@@ -25,12 +25,6 @@ references:
       name: "University of Siegen"
     year: 2026
     doi: 10.5281/zenodo.24127720
-  - type: software
-    authors:
-      - family-names: Mworia
-        given-names: Vincent Mwenda
-    title: "Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction"
-    repository-code: "https://github.com/vincentmworia/Master-Thesis-Reliability-Analysis-of-Indoor-LoRaWAN-Links-using-packet-counter-reconstruction"
   - type: article
     authors:
       - family-names: Obiri
