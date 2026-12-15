@@ -84,6 +84,44 @@ of them in runs the model predicts,227763.0
 "SF7 to SF10, frame before received by kerlink001: 2 to 7 transmissions (% of steps)",0.041
 "SF7 to SF10, frame before received by kerlink001: 8 transmissions (% of steps)",0.003
 "SF7 to SF10, frame before received by kerlink001: not predicted (% of steps)",0.039
+"steps after a frame received by community gateways only, D2 past 16 s: steps",6517.0
+"steps after a frame received by community gateways only, D2 past 16 s: share",77.2134
+"steps after a frame received by community gateways only, D2 within 16 s: steps",23035.0
+"steps after a frame received by community gateways only, D2 within 16 s: share",1.8233
+"steps after a frame received by kerlink001, D2 other: steps",2.0
+"steps after a frame received by kerlink001, D2 other: share",0.0
+"steps after a frame received by kerlink001, D2 past 16 s: steps",557521.0
+"steps after a frame received by kerlink001, D2 past 16 s: share",0.3505
+"steps after a frame received by kerlink001, D2 within 16 s: steps",2105424.0
+"steps after a frame received by kerlink001, D2 within 16 s: share",0.0472
+"steps after a frame received by community gateways only, SF12 to SF7, D2 past 16 s: steps",6517.0
+"steps after a frame received by community gateways only, SF12 to SF7, D2 past 16 s: share",77.2134
+"steps after a frame received by community gateways only, SF12 to SF7, D2 within 16 s: steps",17994.0
+"steps after a frame received by community gateways only, SF12 to SF7, D2 within 16 s: share",1.9618
+"steps after a frame received by community gateways only, SF7 to SF10, D2 within 16 s: steps",5041.0
+"steps after a frame received by community gateways only, SF7 to SF10, D2 within 16 s: share",1.3291
+"steps after a frame received by kerlink001, SF12 to SF7, D2 other: steps",2.0
+"steps after a frame received by kerlink001, SF12 to SF7, D2 other: share",0.0
+"steps after a frame received by kerlink001, SF12 to SF7, D2 past 16 s: steps",557521.0
+"steps after a frame received by kerlink001, SF12 to SF7, D2 past 16 s: share",0.3505
+"steps after a frame received by kerlink001, SF12 to SF7, D2 within 16 s: steps",1428539.0
+"steps after a frame received by kerlink001, SF12 to SF7, D2 within 16 s: share",0.0514
+"steps after a frame received by kerlink001, SF7 to SF10, D2 within 16 s: steps",676885.0
+"steps after a frame received by kerlink001, SF7 to SF10, D2 within 16 s: share",0.0383
+"first acknowledgment through a community gateway failed, SNR (-30, -15] dB (%)",87.888
+"first acknowledgment through a community gateway failed, SNR (-15, -12] dB (%)",88.686
+"first acknowledgment through a community gateway failed, SNR (-12, -9] dB (%)",89.128
+"first acknowledgment through a community gateway failed, SNR (-9, -6] dB (%)",85.161
+"first acknowledgment through a community gateway failed, SNR (-6, -3] dB (%)",75.616
+"first acknowledgment through a community gateway failed, SNR (-3, 0] dB (%)",56.191
+"first acknowledgment through a community gateway failed, SNR (0, 20] dB (%)",29.96
+"first acknowledgment through a community gateway, SNR (-30, -15] dB: frames",677.0
+"first acknowledgment through a community gateway, SNR (-15, -12] dB: frames",601.0
+"first acknowledgment through a community gateway, SNR (-12, -9] dB: frames",975.0
+"first acknowledgment through a community gateway, SNR (-9, -6] dB: frames",1368.0
+"first acknowledgment through a community gateway, SNR (-6, -3] dB: frames",1583.0
+"first acknowledgment through a community gateway, SNR (-3, 0] dB: frames",1066.0
+"first acknowledgment through a community gateway, SNR (0, 20] dB: frames",247.0
 "silences, other, SF12 to SF7: silences",62.0
 "silences, other, SF12 to SF7: hours",365.0691
 "silences, other, SF12 to SF7: share of the silent time (%)",60.2107
