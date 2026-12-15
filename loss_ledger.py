@@ -70,7 +70,7 @@ def adjusted_rssi(rssi, snr):
 
 
 def schedule_sf(p, new):
-    """The SF the sketch sets for attempt p: five attempts per SF, SF12 down to SF7 until the firmware change of 4 July 2025,
+    """The SF the sketch sets for attempt p: five attempts per SF, SF12 down to SF7 until the update of the sketch on 4 July 2025,
     SF7 up to SF10 after it (new = True)."""
     block = p // 5
     return np.where(new, 7 + block % 4, 12 - block % 6)
@@ -120,7 +120,7 @@ def build_frames(raw):
     first = frames.groupby(["device", "session_key"])["received_at"].min().reset_index()
     first["session"] = first.sort_values("received_at").groupby("device").cumcount()
     frames = frames.merge(first[["device", "session_key", "session"]], on=["device", "session_key"])
-    # the schedule: SF7 to SF10 in every session that began on or after 4 July 2025, the day the firmware changed
+    # the schedule: SF7 to SF10 in every session that began on or after 4 July 2025, the day the sketch was updated
     frames["new_schedule"] = frames.groupby(["device", "session"])["received_at"].transform("min") >= pd.Timestamp("2025-07-04", tz="UTC")
     # Zenodo v4 file 1: kerlink001's frames before the cleaning
     k1 = pd.read_csv(KERLINK, usecols=["end_device_ids_device_id", "uplink_message_session_key_id", "uplink_message_f_cnt"])
