@@ -8,6 +8,10 @@ sessions,37.0
 frames received by kerlink001,2663626.0
 frames received by a community gateway,1671997.0
 frames received by community gateways only,30875.0
+stored SNR values of 0 dB,0.0
+frames kerlink001 received and is tried first for,2663558.0
+frames kerlink001 and a community gateway received,1641122.0
+"of these, kerlink001 tried first",1641054.0
 v4 file 1: rows,2663653.0
 v4 file 1: rows of a seventh device,12.0
 v4 file 1: rows that repeat a frame of the six devices,15.0

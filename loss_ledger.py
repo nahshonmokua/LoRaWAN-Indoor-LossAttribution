@@ -20,6 +20,8 @@ DEVICES = {"pilotdevice": "ED0", "pilotdevice01": "ED1", "pilotdevice02": "ED2",
            "pilotdevice03": "ED3", "pilotdevice04": "ED4", "pilotdevice05": "ED5"}
 START, END = pd.Timestamp("2024-10-01", tz="UTC"), pd.Timestamp("2025-10-01", tz="UTC")
 GATEWAY = "kerlink001"
+GATEWAY_NAMES = {"kerlink001": "kerlink", "eui-a84041ffff22def8": "def8", "eui-a84041ffff22dea4": "dea4"}   # the three gateways
+                                                             # with more than a few dozen frames; two others received 47 between them
 SLOTS = [f"uplink_message_rx_metadata_{i}_gateway_ids_gateway_id" for i in range(4)]
 THRESHOLD = 4                                                # minutes of silence of all six devices that make a shared silence
 READINGS = ["co2", "pm25", "temperature", "humidity", "pressure"]   # the sensor readings in each payload: ppm, ug/m3, degC, % RH, hPa
@@ -32,7 +34,9 @@ RAW_COLUMNS = {"time": "db_time", "received_at": "received_at", "end_device_ids_
                "uplink_message_consumed_airtime": "toa", "uplink_message_received_at": "ns_received_at",
                **{f"uplink_message_decoded_payload_{r}": r for r in READINGS},
                **{slot: f"gw{i}" for i, slot in enumerate(SLOTS)},
-               **{f"uplink_message_rx_metadata_{i}_time": f"gt{i}" for i in range(3)}}   # slot 3 has no time in the export
+               **{f"uplink_message_rx_metadata_{i}_time": f"gt{i}" for i in range(3)},   # slot 3 has no time in the export
+               **{f"uplink_message_rx_metadata_{i}_{c}": f"{a}{i}" for i in range(4)
+                  for c, a in (("timestamp", "ts"), ("channel_rssi", "rssi"), ("snr", "snr"))}}
 
 
 def read_raw():
@@ -57,6 +61,14 @@ def modem_text(payloads):
     return payloads.map(flag).astype(bool)
 
 
+def adjusted_rssi(rssi, snr):
+    """The measure by which The Things Stack ranks the gateways that received an uplink for its downlink (lorawan-stack,
+    pkg/networkserver/downlink.go, buildMetadataComparator, with lora.AdjustedRSSI): the channel RSSI plus the SNR when the SNR
+    is -5 dB or less, plus SNR/3 - 10/3 when it lies between -5 and 10 dB."""
+    rssi, snr = np.asarray(rssi, float), np.asarray(snr, float)
+    return rssi + np.where(snr <= -5, snr, np.where(snr < 10, snr / 3 - 10 / 3, 0.0))
+
+
 def schedule_sf(p, new):
     """The SF the sketch sets for attempt p: five attempts per SF, SF12 down to SF7 until the firmware change of 4 July 2025,
     SF7 up to SF10 after it (new = True)."""
@@ -69,21 +81,39 @@ def build_frames(raw):
     the rows of the raw export that store it, and whether Zenodo v4 file 1 (kerlink001, before the cleaning) and file 3 (after it)
     hold it, with the database time of its row in file 3, the clock of that file. Two more times: the network server's time of the
     first copy it received (ns_received_at) and kerlink001's own clock at reception (kerlink_time; the community gateways give
-    none)."""
+    none). For each of the three gateways: its concentrator counter at the end of the reception (ts_*, microseconds), channel
+    RSSI and SNR; and the gateway that the network server tries first for the frame's downlink (first_gateway)."""
     gw = raw[[f"gw{i}" for i in range(4)]]
     kerlink_time = raw["gt0"].where(gw["gw0"].eq(GATEWAY))
     for i in (1, 2):
         kerlink_time = kerlink_time.fillna(raw[f"gt{i}"].where(gw[f"gw{i}"].eq(GATEWAY)))
     raw = raw.assign(by_kerlink=gw.eq(GATEWAY).any(axis=1), by_community=(gw.notna() & gw.ne(GATEWAY)).any(axis=1),
                      kerlink_time=kerlink_time)
+    # each gateway's concentrator counter (microseconds, 32 bits), channel RSSI and SNR, and the gateway that the network server
+    # tries first for the downlink: the highest adjusted RSSI. The export leaves out an SNR of exactly 0 dB, as it leaves out other
+    # zero values, so a gateway entry without an SNR has 0 dB.
+    per_gw = {}
+    for gid, name in GATEWAY_NAMES.items():
+        for c in ("ts", "rssi", "snr"):
+            v = pd.Series(np.nan, index=raw.index)
+            for i in range(4):
+                v = v.fillna(raw[f"{c}{i}"].where(gw[f"gw{i}"].eq(gid)))
+            per_gw[f"{c}_{name}"] = v
+        per_gw[f"snr_{name}"] = per_gw[f"snr_{name}"].mask(per_gw[f"rssi_{name}"].notna() & per_gw[f"snr_{name}"].isna(), 0.0)
+    adj = np.column_stack([np.where(gw[f"gw{i}"].notna(), adjusted_rssi(raw[f"rssi{i}"], raw[f"snr{i}"].fillna(0.0)), -np.inf)
+                           for i in range(4)])
+    first_gateway = np.take_along_axis(gw.to_numpy(dtype=object), adj.argmax(axis=1)[:, None], axis=1)[:, 0]   # ties: the earlier slot
+    raw = raw.assign(**per_gw, first_gateway=first_gateway)
     key = ["device", "session_key", "f"]
     g = raw.groupby(key, sort=False)
     assert g["received_at"].nunique().eq(1).all() and g["payload"].nunique().eq(1).all()   # copies of a frame are identical
     assert g["ns_received_at"].nunique().eq(1).all()
+    assert all(g[c].nunique(dropna=False).le(1).all() for c in [*per_gw, "first_gateway"])
     frames = g.agg(received_at=("received_at", "first"), ns_received_at=("ns_received_at", "first"),
                    kerlink_time=("kerlink_time", "max"), copies=("received_at", "size"), by_kerlink=("by_kerlink", "max"),
                    by_community=("by_community", "max"), p=("p", "first"), sf=("sf", "first"), freq=("freq", "first"),
-                   toa=("toa", "first"), payload=("payload", "first"), **{r: (r, "first") for r in READINGS}).reset_index()
+                   toa=("toa", "first"), payload=("payload", "first"), **{r: (r, "first") for r in READINGS},
+                   **{c: (c, "first") for c in [*per_gw, "first_gateway"]}).reset_index()
     frames["modem_text"] = modem_text(frames["payload"])
     frames.loc[frames["modem_text"], ["p"] + READINGS] = np.nan                 # neither counter nor sensor values in these frames
     # sessions numbered per device in the order they began
@@ -110,7 +140,8 @@ def build_frames(raw):
     frames = frames.merge(rows, on=key, how="left")
     frames["cleaned_rows"] = frames["cleaned_rows"].fillna(0).astype("int64")
     columns = ["device", "session", "f", "received_at", "ns_received_at", "kerlink_time", "p", "sf", "freq", "toa"] + READINGS + [
-               "copies", "by_kerlink", "by_community", "kerlink", "cleaned_rows", "cleaned_time", "modem_text", "new_schedule"]
+               "copies", "by_kerlink", "by_community", "kerlink", "cleaned_rows", "cleaned_time", "modem_text", "new_schedule",
+               *per_gw, "first_gateway"]
     return frames[columns].sort_values(["device", "session", "f"]).reset_index(drop=True)
 
 

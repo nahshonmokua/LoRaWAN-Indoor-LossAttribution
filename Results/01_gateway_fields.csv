@@ -1,0 +1,4 @@
+gateway,frames,frames with its counter,frames without a stored SNR,median RSSI (dBm),median SNR (dB),frames for which it is tried first
+kerlink001,2663626,2663626,547,-68.0,10.0,2663558
+eui-a84041ffff22def8,1647889,1647889,17307,-118.0,-5.5,30209
+eui-a84041ffff22dea4,283713,283713,0,-120.0,-16.0,716
