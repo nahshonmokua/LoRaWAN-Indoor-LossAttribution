@@ -242,6 +242,31 @@ def inside(time, silences):
     return out
 
 
+def day_of_year(time):
+    """The day of the year of each time: 0 for 1 October 2024 (UTC) to 364 for 30 September 2025."""
+    d = ((pd.Series(time) - START) // pd.Timedelta(days=1)).to_numpy(dtype="int64")
+    assert ((d >= 0) & (d < (END - START).days)).all()
+    return d
+
+
+def per_day(day, values=None):
+    """The count of each day of the year, or the sum of the values on it."""
+    return np.bincount(day, weights=values, minlength=(END - START).days)
+
+
+def block_bootstrap(counts, block=7, draws=2000, seed=20261215):
+    """Moving-block bootstrap over the days of the year (Kuensch 1989): each draw joins blocks of `block` consecutive days, each
+    starting on a day drawn at random, into a year of the same length and sums `counts` (one row per day, one column per count)
+    over it. Every column is summed over the same days, so that ratios of columns and their differences come from the same
+    years. Returns one row per draw."""
+    counts = np.asarray(counts, float)
+    n = len(counts)
+    rng = np.random.default_rng(seed)
+    starts = rng.integers(0, n - block + 1, size=(draws, -(-n // block)))
+    days = (starts[:, :, None] + np.arange(block)).reshape(draws, -1)[:, :n]
+    return np.stack([counts[d].sum(axis=0) for d in days])
+
+
 def draft_reconstruction(clean, minutes=THRESHOLD):
     """The draft's reconstruction, rule for rule, on the cleaned file (Zenodo v4, file 3): per device in time order, delta p and
     delta f between consecutive rows; delta f < 0 is a reset and its interval is not reconstructed; firmware-level drops

@@ -15,6 +15,35 @@ frames before the first stored frame of a later session,121.0
 "PDR: cleaned file, outside silences (%)",98.7609
 "PDR: link to kerlink001, outside silences (%)",98.8856
 "PDR: network, outside network silences (%)",99.9717
+"PDR: cleaned file, per attempt: 95 % low",79.1745
+"PDR: cleaned file, per attempt: 95 % high",88.6892
+"PDR: cleaned file, per frame: 95 % low",85.9057
+"PDR: cleaned file, per frame: 95 % high",96.3297
+"PDR: cleaned file, outside silences: 95 % low",98.6255
+"PDR: cleaned file, outside silences: 95 % high",98.9
+"PDR: link to kerlink001, outside silences: 95 % low",98.771
+"PDR: link to kerlink001, outside silences: 95 % high",99.0062
+"PDR: network, outside network silences: 95 % low",99.9422
+"PDR: network, outside network silences: 95 % high",99.9892
+pass rate: transmitted by the modem (%),92.0086
+pass rate: sent outside a network silence (%),93.1252
+pass rate: stored by a gateway (%),99.9717
+pass rate: received by kerlink001 (%),98.8541
+pass rate: kept by the cleaning (%),99.8739
+availability: network: silences,114.0
+availability: network: silent hours,606.319
+availability: network: available (%),93.0786
+availability: network: mean silence (h),5.3186
+availability: network: median silence (h),0.3908
+availability: network: longest silence (h),199.7042
+availability: network: operating hours per silence,71.5235
+availability: kerlink001: silences,80.0
+availability: kerlink001: silent hours,628.1422
+availability: kerlink001: available (%),92.8294
+availability: kerlink001: mean silence (h),7.8518
+availability: kerlink001: median silence (h),0.6553
+availability: kerlink001: longest silence (h),199.7042
+availability: kerlink001: operating hours per silence,101.6482
 frames received by community gateways per hour outside kerlink001 silences,205.44
 kerlink001 silences located: nothing stored,74.0
 kerlink001 silences located: partly,4.0
