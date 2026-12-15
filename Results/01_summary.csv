@@ -26,4 +26,4 @@ modem text: of these in v4 file 1,26.0
 modem text: of these in v4 file 3,0.0
 "frames that follow the schedule, SF12 to SF7, until 4 July 2025 (%)",99.861
 "frames that follow the schedule, SF7 to SF10, from 4 July 2025 (%)",99.963
-frames at SF11 or SF12 after the firmware change,48.0
+frames at SF11 or SF12 after the update of the sketch,48.0
