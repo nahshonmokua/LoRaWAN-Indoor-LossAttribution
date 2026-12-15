@@ -1,5 +1,5 @@
 share,minus,difference (points),95 % low,95 % high
-"overlap an RX1 slot, kerlink001 tried first",overlap neither a slot nor an uplink,53.8338,50.4264,57.3975
-"overlap either slot, kerlink001 tried first",overlap neither a slot nor an uplink,34.5812,31.2186,37.3405
-"SF12 to SF7, frame before received by community gateways only: 8 transmissions","SF12 to SF7, frame before received by kerlink001: 8 transmissions",20.4203,18.9609,21.915
-"frame before received by community gateways only, D2 past 16 s: run of 8 transmissions","frame before received by community gateways only, D2 within 16 s: run of 8 transmissions",75.3901,72.7535,78.6705
+"overlap an RX1 slot, kerlink001 tried first",overlap neither a slot nor an uplink,53.8338,50.964,56.163
+"overlap either slot, kerlink001 tried first",overlap neither a slot nor an uplink,34.5812,31.3066,37.3105
+"SF12 to SF7, frame before received by community gateways only: 8 transmissions","SF12 to SF7, frame before received by kerlink001: 8 transmissions",20.4203,18.8909,21.8515
+"frame before received by community gateways only, D2 past 16 s: run of 8 transmissions","frame before received by community gateways only, D2 within 16 s: run of 8 transmissions",75.3901,72.4495,78.4205
