@@ -22,6 +22,39 @@ frames kerlink001 missed that overlap: RX1 acknowledgment (%),61.26
 frames kerlink001 missed that overlap: either acknowledgment (%),72.2
 "frames kerlink001 missed that overlap: another device's uplink, no acknowledgment (%)",4.57
 frames kerlink001 missed that overlap: none of these (%),23.23
+own counter: all: frames,1669725.0
+"own counter: overlap an RX1 slot, kerlink001 tried first: frames",33162.0
+"own counter: overlap an RX2 slot, kerlink001 tried first: frames",35337.0
+"own counter: overlap either slot, kerlink001 tried first: frames",60735.0
+"own counter: control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001: frames",160.0
+"own counter: control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001: frames",336.0
+"own counter: overlap a slot of an uplink with a community gateway tried first, no other slot: frames",1.0
+"own counter: overlap another device's uplink, no slot: frames",85165.0
+own counter: overlap neither a slot nor an uplink: frames,1523398.0
+own counter: all: kerlink001 missed (%),1.747
+"own counter: overlap an RX1 slot, kerlink001 tried first: kerlink001 missed (%)",54.267
+"own counter: overlap an RX2 slot, kerlink001 tried first: kerlink001 missed (%)",23.151
+"own counter: overlap either slot, kerlink001 tried first: kerlink001 missed (%)",35.014
+"own counter: control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001: kerlink001 missed (%)",0.0
+"own counter: control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001: kerlink001 missed (%)",0.0
+"own counter: overlap a slot of an uplink with a community gateway tried first, no other slot: kerlink001 missed (%)",0.0
+"own counter: overlap another device's uplink, no slot: kerlink001 missed (%)",1.528
+own counter: overlap neither a slot nor an uplink: kerlink001 missed (%),0.433
+own counter: frames kerlink001 missed that overlap one of its slots (%),72.91
+frames kerlink001 received,2663626.0
+"of them, kerlink001 tried first",2663558.0
+"own counter, one slot, SF12 to SF7, RX1: frames",21885.0
+"own counter, one slot, SF12 to SF7, RX1 and RX2: frames",7263.0
+"own counter, one slot, SF12 to SF7, RX2: frames",19008.0
+"own counter, one slot, SF7 to SF10, RX1: frames",3386.0
+"own counter, one slot, SF7 to SF10, RX1 and RX2: frames",1.0
+"own counter, one slot, SF7 to SF10, RX2: frames",8476.0
+"own counter, one slot, SF12 to SF7, RX1: missed (%)",44.748
+"own counter, one slot, SF12 to SF7, RX1 and RX2: missed (%)",62.853
+"own counter, one slot, SF12 to SF7, RX2: missed (%)",16.398
+"own counter, one slot, SF7 to SF10, RX1: missed (%)",94.389
+"own counter, one slot, SF7 to SF10, RX1 and RX2: missed (%)",100.0
+"own counter, one slot, SF7 to SF10, RX2: missed (%)",1.286
 "late frames, first transmission under an acknowledgment of kerlink001 (%)",57.71
 frames on time under an acknowledgment of kerlink001 (%),2.65
 "frames with one attempt and one frame on either side, SF7-SF10",2103980.0

@@ -1,0 +1,270 @@
+uplinks,bin,pairs,missed
+"tried first, SF12 to SF7",3.0,1377,0.799
+"tried first, SF12 to SF7",3.05,1314,0.989
+"tried first, SF12 to SF7",3.1,1155,1.212
+"tried first, SF12 to SF7",3.15,1350,0.593
+"tried first, SF12 to SF7",3.2,1209,0.662
+"tried first, SF12 to SF7",3.25,1037,0.289
+"tried first, SF12 to SF7",3.3,1003,0.499
+"tried first, SF12 to SF7",3.35,1298,0.616
+"tried first, SF12 to SF7",3.4,1145,0.611
+"tried first, SF12 to SF7",3.45,1381,1.086
+"tried first, SF12 to SF7",3.5,1308,1.223
+"tried first, SF12 to SF7",3.55,1209,0.91
+"tried first, SF12 to SF7",3.6,1102,1.724
+"tried first, SF12 to SF7",3.65,1373,1.311
+"tried first, SF12 to SF7",3.7,1294,1.159
+"tried first, SF12 to SF7",3.75,1442,0.763
+"tried first, SF12 to SF7",3.8,1593,0.691
+"tried first, SF12 to SF7",3.85,1665,1.081
+"tried first, SF12 to SF7",3.9,1437,1.183
+"tried first, SF12 to SF7",3.95,1239,0.969
+"tried first, SF12 to SF7",4.0,1156,0.952
+"tried first, SF12 to SF7",4.05,1273,1.178
+"tried first, SF12 to SF7",4.1,1182,1.861
+"tried first, SF12 to SF7",4.15,1137,0.792
+"tried first, SF12 to SF7",4.2,1121,1.07
+"tried first, SF12 to SF7",4.25,1051,0.856
+"tried first, SF12 to SF7",4.3,1010,0.99
+"tried first, SF12 to SF7",4.35,1034,0.87
+"tried first, SF12 to SF7",4.4,1060,1.038
+"tried first, SF12 to SF7",4.45,1065,1.127
+"tried first, SF12 to SF7",4.5,1056,0.947
+"tried first, SF12 to SF7",4.55,1076,0.651
+"tried first, SF12 to SF7",4.6,1028,1.654
+"tried first, SF12 to SF7",4.65,986,1.42
+"tried first, SF12 to SF7",4.7,1086,0.737
+"tried first, SF12 to SF7",4.75,992,14.214
+"tried first, SF12 to SF7",4.8,996,16.767
+"tried first, SF12 to SF7",4.85,935,32.834
+"tried first, SF12 to SF7",4.9,709,53.879
+"tried first, SF12 to SF7",4.95,967,70.941
+"tried first, SF12 to SF7",5.0,862,56.032
+"tried first, SF12 to SF7",5.05,822,48.054
+"tried first, SF12 to SF7",5.1,974,48.973
+"tried first, SF12 to SF7",5.15,1038,38.439
+"tried first, SF12 to SF7",5.2,1038,35.356
+"tried first, SF12 to SF7",5.25,1008,34.623
+"tried first, SF12 to SF7",5.3,1123,25.111
+"tried first, SF12 to SF7",5.35,1242,23.188
+"tried first, SF12 to SF7",5.4,1077,24.977
+"tried first, SF12 to SF7",5.45,970,20.928
+"tried first, SF12 to SF7",5.5,960,20.521
+"tried first, SF12 to SF7",5.55,1166,19.897
+"tried first, SF12 to SF7",5.6,1207,20.795
+"tried first, SF12 to SF7",5.65,1058,10.775
+"tried first, SF12 to SF7",5.7,1310,10.458
+"tried first, SF12 to SF7",5.75,1412,11.473
+"tried first, SF12 to SF7",5.8,1375,15.2
+"tried first, SF12 to SF7",5.85,1426,21.038
+"tried first, SF12 to SF7",5.9,1532,28.721
+"tried first, SF12 to SF7",5.95,1449,32.298
+"tried first, SF12 to SF7",6.0,1231,30.788
+"tried first, SF12 to SF7",6.05,1507,34.307
+"tried first, SF12 to SF7",6.1,1574,28.335
+"tried first, SF12 to SF7",6.15,1637,5.376
+"tried first, SF12 to SF7",6.2,1800,1.222
+"tried first, SF12 to SF7",6.25,1457,1.235
+"tried first, SF12 to SF7",6.3,1457,0.755
+"tried first, SF12 to SF7",6.35,1517,0.989
+"tried first, SF12 to SF7",6.4,1656,0.725
+"tried first, SF12 to SF7",6.45,1696,1.12
+"tried first, SF12 to SF7",6.5,1649,1.455
+"tried first, SF12 to SF7",6.55,1692,1.005
+"tried first, SF12 to SF7",6.6,1584,1.263
+"tried first, SF12 to SF7",6.65,1433,0.628
+"tried first, SF12 to SF7",6.7,1649,0.788
+"tried first, SF12 to SF7",6.75,1472,1.834
+"tried first, SF12 to SF7",6.8,1506,1.062
+"tried first, SF12 to SF7",6.85,1500,0.8
+"tried first, SF12 to SF7",6.9,1480,1.622
+"tried first, SF12 to SF7",6.95,1477,1.083
+"tried first, SF12 to SF7",7.0,1309,2.215
+"tried first, SF12 to SF7",7.05,1497,1.136
+"tried first, SF12 to SF7",7.1,1543,1.296
+"tried first, SF12 to SF7",7.15,1462,0.889
+"tried first, SF12 to SF7",7.2,1378,0.726
+"tried first, SF12 to SF7",7.25,1589,1.133
+"tried first, SF12 to SF7",7.3,1437,0.626
+"tried first, SF12 to SF7",7.35,1710,1.053
+"tried first, SF12 to SF7",7.4,1779,0.731
+"tried first, SF12 to SF7",7.45,1662,1.083
+"tried first, SF7 to SF10",3.0,594,0.0
+"tried first, SF7 to SF10",3.05,484,0.413
+"tried first, SF7 to SF10",3.1,576,0.521
+"tried first, SF7 to SF10",3.15,497,0.402
+"tried first, SF7 to SF10",3.2,528,1.326
+"tried first, SF7 to SF10",3.25,297,0.673
+"tried first, SF7 to SF10",3.3,257,2.724
+"tried first, SF7 to SF10",3.35,283,9.541
+"tried first, SF7 to SF10",3.4,491,0.204
+"tried first, SF7 to SF10",3.45,563,3.197
+"tried first, SF7 to SF10",3.5,582,2.405
+"tried first, SF7 to SF10",3.55,518,0.193
+"tried first, SF7 to SF10",3.6,507,0.592
+"tried first, SF7 to SF10",3.65,275,0.364
+"tried first, SF7 to SF10",3.7,258,1.55
+"tried first, SF7 to SF10",3.75,358,0.559
+"tried first, SF7 to SF10",3.8,411,0.243
+"tried first, SF7 to SF10",3.85,276,0.0
+"tried first, SF7 to SF10",3.9,314,0.955
+"tried first, SF7 to SF10",3.95,317,0.315
+"tried first, SF7 to SF10",4.0,445,0.449
+"tried first, SF7 to SF10",4.05,229,0.873
+"tried first, SF7 to SF10",4.1,413,0.484
+"tried first, SF7 to SF10",4.15,328,0.915
+"tried first, SF7 to SF10",4.2,323,1.238
+"tried first, SF7 to SF10",4.25,298,0.0
+"tried first, SF7 to SF10",4.3,461,0.217
+"tried first, SF7 to SF10",4.35,292,0.342
+"tried first, SF7 to SF10",4.4,156,1.282
+"tried first, SF7 to SF10",4.45,169,1.775
+"tried first, SF7 to SF10",4.5,157,0.0
+"tried first, SF7 to SF10",4.55,26,0.0
+"tried first, SF7 to SF10",4.6,41,0.0
+"tried first, SF7 to SF10",4.65,70,0.0
+"tried first, SF7 to SF10",4.7,110,0.0
+"tried first, SF7 to SF10",4.75,94,48.936
+"tried first, SF7 to SF10",4.8,216,50.0
+"tried first, SF7 to SF10",4.85,346,89.017
+"tried first, SF7 to SF10",4.9,301,95.681
+"tried first, SF7 to SF10",4.95,277,99.278
+"tried first, SF7 to SF10",5.0,340,92.353
+"tried first, SF7 to SF10",5.05,533,81.989
+"tried first, SF7 to SF10",5.1,371,74.663
+"tried first, SF7 to SF10",5.15,363,49.311
+"tried first, SF7 to SF10",5.2,556,36.511
+"tried first, SF7 to SF10",5.25,538,30.112
+"tried first, SF7 to SF10",5.3,528,10.038
+"tried first, SF7 to SF10",5.35,585,1.88
+"tried first, SF7 to SF10",5.4,622,1.447
+"tried first, SF7 to SF10",5.45,632,1.266
+"tried first, SF7 to SF10",5.5,573,3.141
+"tried first, SF7 to SF10",5.55,828,0.483
+"tried first, SF7 to SF10",5.6,653,0.459
+"tried first, SF7 to SF10",5.65,830,0.361
+"tried first, SF7 to SF10",5.7,737,0.678
+"tried first, SF7 to SF10",5.75,752,0.665
+"tried first, SF7 to SF10",5.8,782,1.407
+"tried first, SF7 to SF10",5.85,698,0.716
+"tried first, SF7 to SF10",5.9,632,2.69
+"tried first, SF7 to SF10",5.95,701,1.854
+"tried first, SF7 to SF10",6.0,782,0.895
+"tried first, SF7 to SF10",6.05,910,3.297
+"tried first, SF7 to SF10",6.1,646,1.084
+"tried first, SF7 to SF10",6.15,601,1.83
+"tried first, SF7 to SF10",6.2,699,0.572
+"tried first, SF7 to SF10",6.25,1158,1.641
+"tried first, SF7 to SF10",6.3,858,1.282
+"tried first, SF7 to SF10",6.35,693,0.433
+"tried first, SF7 to SF10",6.4,961,0.624
+"tried first, SF7 to SF10",6.45,1337,0.748
+"tried first, SF7 to SF10",6.5,996,0.703
+"tried first, SF7 to SF10",6.55,1173,0.767
+"tried first, SF7 to SF10",6.6,1582,0.442
+"tried first, SF7 to SF10",6.65,1058,0.378
+"tried first, SF7 to SF10",6.7,765,0.392
+"tried first, SF7 to SF10",6.75,629,0.0
+"tried first, SF7 to SF10",6.8,543,0.368
+"tried first, SF7 to SF10",6.85,512,0.0
+"tried first, SF7 to SF10",6.9,469,1.493
+"tried first, SF7 to SF10",6.95,419,0.239
+"tried first, SF7 to SF10",7.0,415,2.169
+"tried first, SF7 to SF10",7.05,517,3.868
+"tried first, SF7 to SF10",7.1,548,15.876
+"tried first, SF7 to SF10",7.15,404,5.198
+"tried first, SF7 to SF10",7.2,661,12.859
+"tried first, SF7 to SF10",7.25,869,1.726
+"tried first, SF7 to SF10",7.3,609,0.164
+"tried first, SF7 to SF10",7.35,619,1.454
+"tried first, SF7 to SF10",7.4,734,0.136
+"tried first, SF7 to SF10",7.45,1048,1.05
+uplink kerlink001 missed,3.0,21,0.0
+uplink kerlink001 missed,3.05,15,6.667
+uplink kerlink001 missed,3.1,6,0.0
+uplink kerlink001 missed,3.15,10,0.0
+uplink kerlink001 missed,3.2,6,0.0
+uplink kerlink001 missed,3.25,3,0.0
+uplink kerlink001 missed,3.3,6,0.0
+uplink kerlink001 missed,3.35,7,0.0
+uplink kerlink001 missed,3.4,13,0.0
+uplink kerlink001 missed,3.45,14,0.0
+uplink kerlink001 missed,3.5,9,0.0
+uplink kerlink001 missed,3.55,9,0.0
+uplink kerlink001 missed,3.6,9,0.0
+uplink kerlink001 missed,3.65,14,0.0
+uplink kerlink001 missed,3.7,13,0.0
+uplink kerlink001 missed,3.75,7,0.0
+uplink kerlink001 missed,3.8,16,0.0
+uplink kerlink001 missed,3.85,16,0.0
+uplink kerlink001 missed,3.9,14,0.0
+uplink kerlink001 missed,3.95,6,0.0
+uplink kerlink001 missed,4.0,15,6.667
+uplink kerlink001 missed,4.05,10,0.0
+uplink kerlink001 missed,4.1,14,0.0
+uplink kerlink001 missed,4.15,7,0.0
+uplink kerlink001 missed,4.2,9,0.0
+uplink kerlink001 missed,4.25,6,0.0
+uplink kerlink001 missed,4.3,12,0.0
+uplink kerlink001 missed,4.35,9,0.0
+uplink kerlink001 missed,4.4,16,0.0
+uplink kerlink001 missed,4.45,22,0.0
+uplink kerlink001 missed,4.5,23,0.0
+uplink kerlink001 missed,4.55,9,0.0
+uplink kerlink001 missed,4.6,16,0.0
+uplink kerlink001 missed,4.65,20,0.0
+uplink kerlink001 missed,4.7,14,0.0
+uplink kerlink001 missed,4.75,7,0.0
+uplink kerlink001 missed,4.8,5,0.0
+uplink kerlink001 missed,4.85,6,0.0
+uplink kerlink001 missed,4.9,3,0.0
+uplink kerlink001 missed,4.95,1,0.0
+uplink kerlink001 missed,5.05,1,0.0
+uplink kerlink001 missed,5.1,12,0.0
+uplink kerlink001 missed,5.15,8,0.0
+uplink kerlink001 missed,5.2,6,0.0
+uplink kerlink001 missed,5.25,9,0.0
+uplink kerlink001 missed,5.3,7,0.0
+uplink kerlink001 missed,5.35,6,0.0
+uplink kerlink001 missed,5.4,3,0.0
+uplink kerlink001 missed,5.45,7,0.0
+uplink kerlink001 missed,5.5,3,33.333
+uplink kerlink001 missed,5.55,20,0.0
+uplink kerlink001 missed,5.6,5,0.0
+uplink kerlink001 missed,5.65,8,0.0
+uplink kerlink001 missed,5.7,7,0.0
+uplink kerlink001 missed,5.75,8,0.0
+uplink kerlink001 missed,5.8,10,20.0
+uplink kerlink001 missed,5.85,14,0.0
+uplink kerlink001 missed,5.9,22,0.0
+uplink kerlink001 missed,5.95,15,0.0
+uplink kerlink001 missed,6.0,16,0.0
+uplink kerlink001 missed,6.05,37,0.0
+uplink kerlink001 missed,6.1,39,0.0
+uplink kerlink001 missed,6.15,35,0.0
+uplink kerlink001 missed,6.2,25,0.0
+uplink kerlink001 missed,6.25,37,2.703
+uplink kerlink001 missed,6.3,58,0.0
+uplink kerlink001 missed,6.35,40,0.0
+uplink kerlink001 missed,6.4,50,2.0
+uplink kerlink001 missed,6.45,20,0.0
+uplink kerlink001 missed,6.5,17,5.882
+uplink kerlink001 missed,6.55,23,0.0
+uplink kerlink001 missed,6.6,19,0.0
+uplink kerlink001 missed,6.65,34,2.941
+uplink kerlink001 missed,6.7,24,0.0
+uplink kerlink001 missed,6.75,12,0.0
+uplink kerlink001 missed,6.8,20,0.0
+uplink kerlink001 missed,6.85,8,0.0
+uplink kerlink001 missed,6.9,12,8.333
+uplink kerlink001 missed,6.95,17,0.0
+uplink kerlink001 missed,7.0,21,0.0
+uplink kerlink001 missed,7.05,25,0.0
+uplink kerlink001 missed,7.1,25,0.0
+uplink kerlink001 missed,7.15,21,0.0
+uplink kerlink001 missed,7.2,10,0.0
+uplink kerlink001 missed,7.25,17,0.0
+uplink kerlink001 missed,7.3,20,0.0
+uplink kerlink001 missed,7.35,27,0.0
+uplink kerlink001 missed,7.4,32,0.0
+uplink kerlink001 missed,7.45,13,0.0

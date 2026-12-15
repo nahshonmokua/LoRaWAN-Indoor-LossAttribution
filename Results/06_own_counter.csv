@@ -1,0 +1,10 @@
+frames,count,kerlink001 missed,kerlink001 missed (%)
+all,1669725,29166,1.747
+"overlap an RX1 slot, kerlink001 tried first",33162,17996,54.267
+"overlap an RX2 slot, kerlink001 tried first",35337,8181,23.151
+"overlap either slot, kerlink001 tried first",60735,21266,35.014
+"control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001",160,0,0.0
+"control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001",336,0,0.0
+"overlap a slot of an uplink with a community gateway tried first, no other slot",1,0,0.0
+"overlap another device's uplink, no slot",85165,1301,1.528
+overlap neither a slot nor an uplink,1523398,6599,0.433
