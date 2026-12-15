@@ -1,0 +1,46 @@
+reading,outcome,held fixed,odds ratio per IQR,95 % low,95 % high,p,"p, clusters by week","Holm p, five readings","Holm p, five readings, clusters by week","Holm p, 15 tests",share asked (%),change per IQR (points),95 % low (points),95 % high (points)
+co2,kerlink001 received the frame,nothing else,1.027259,0.986561,1.069635,0.192235,0.18114,0.576704,0.638654,1.0,98.229561,0.04617,-0.023683,0.113349
+co2,the cleaning kept the frame,nothing else,0.537833,0.4643,0.623013,0.0,0.0,0.0,0.0,0.0,99.878116,-0.104499,-0.140259,-0.073608
+co2,the cleaned file holds the frame,nothing else,0.825263,0.76851,0.886208,0.0,0.0,1e-06,0.0,2e-06,98.780831,-0.254336,-0.361433,-0.154395
+co2,kerlink001 received the frame,"device, hour, weekday, SF",1.035449,0.978669,1.095524,0.226027,0.180702,0.904109,0.722807,1.0,98.229561,0.059575,-0.03789,0.151874
+co2,the cleaning kept the frame,"device, hour, weekday, SF",0.517617,0.444784,0.602377,0.0,0.0,0.0,0.0,0.0,99.878116,-0.11332,-0.151729,-0.080292
+co2,the cleaned file holds the frame,"device, hour, weekday, SF",0.843555,0.775978,0.917016,6.5e-05,7.8e-05,0.00026,0.000392,0.000781,98.780831,-0.222846,-0.346459,-0.108861
+co2,kerlink001 received the frame,"device, hour, weekday, SF, month",1.037888,0.985541,1.093015,0.159011,0.135982,0.636044,0.543926,1.0,98.229561,0.063527,-0.025508,0.14822
+co2,the cleaning kept the frame,"device, hour, weekday, SF, month",0.492631,0.418882,0.579365,0.0,0.0,0.0,0.0,0.0,99.878116,-0.12522,-0.1686,-0.088305
+co2,the cleaned file holds the frame,"device, hour, weekday, SF, month",0.882634,0.806712,0.965701,0.006517,0.005023,0.02607,0.020091,0.071692,98.780831,-0.159881,-0.287711,-0.042755
+pm25,kerlink001 received the frame,nothing else,1.012867,0.973008,1.05436,0.532519,0.61392,1.0,1.0,1.0,98.229561,0.022098,-0.04822,0.089745
+pm25,the cleaning kept the frame,nothing else,0.670875,0.599054,0.751307,0.0,0.0,0.0,0.0,0.0,99.878116,-0.059686,-0.081411,-0.04028
+pm25,the cleaned file holds the frame,nothing else,0.910192,0.848749,0.976082,0.008318,0.009855,0.024953,0.039419,0.091494,98.780831,-0.118686,-0.214147,-0.029502
+pm25,kerlink001 received the frame,"device, hour, weekday, SF",0.991752,0.952984,1.032096,0.683919,0.75261,1.0,1.0,1.0,98.229561,-0.014462,-0.085724,0.054113
+pm25,the cleaning kept the frame,"device, hour, weekday, SF",0.691187,0.616276,0.775204,0.0,0.0,0.0,0.0,0.0,99.878116,-0.05436,-0.075741,-0.035289
+pm25,the cleaned file holds the frame,"device, hour, weekday, SF",0.863542,0.808204,0.92267,1.4e-05,0.000119,7.1e-05,0.000478,0.000184,98.780831,-0.18994,-0.284971,-0.100832
+pm25,kerlink001 received the frame,"device, hour, weekday, SF, month",1.00128,0.956914,1.047702,0.955895,0.964269,1.0,1.0,1.0,98.229561,0.002223,-0.078242,0.079245
+pm25,the cleaning kept the frame,"device, hour, weekday, SF, month",0.700639,0.617591,0.794855,0.0,0.0,0.0,0.0,0.0,99.878116,-0.051987,-0.075321,-0.031409
+pm25,the cleaned file holds the frame,"device, hour, weekday, SF, month",0.870755,0.809865,0.936224,0.000183,0.000866,0.000914,0.004329,0.002376,98.780831,-0.17843,-0.281933,-0.081969
+temperature,kerlink001 received the frame,nothing else,1.012223,0.916701,1.117698,0.810156,0.840613,1.0,1.0,1.0,98.229561,0.021005,-0.157774,0.183476
+temperature,the cleaning kept the frame,nothing else,1.222554,0.75885,1.969611,0.408885,0.477336,0.581148,0.631173,1.0,99.878116,0.022166,-0.038671,0.059965
+temperature,the cleaned file holds the frame,nothing else,1.168577,1.046125,1.305362,0.005808,0.069654,0.023231,0.208961,0.069693,98.780831,0.174037,0.053128,0.282528
+temperature,kerlink001 received the frame,"device, hour, weekday, SF",0.986429,0.895702,1.086347,0.781346,0.817674,1.0,1.0,1.0,98.229561,-0.02392,-0.202089,0.138425
+temperature,the cleaning kept the frame,"device, hour, weekday, SF",1.307937,0.769805,2.222248,0.320889,0.390818,0.583303,0.625587,1.0,99.878116,0.028669,-0.036389,0.067
+temperature,the cleaned file holds the frame,"device, hour, weekday, SF",1.223244,1.098153,1.362585,0.000251,0.015147,0.000753,0.04544,0.002762,98.780831,0.220278,0.107758,0.321509
+temperature,kerlink001 received the frame,"device, hour, weekday, SF, month",0.968933,0.857594,1.094726,0.612323,0.670526,1.0,1.0,1.0,98.229561,-0.055729,-0.287935,0.150714
+temperature,the cleaning kept the frame,"device, hour, weekday, SF, month",0.653856,0.294343,1.452482,0.296786,0.328452,0.296786,0.328452,1.0,99.878116,-0.064404,-0.290998,0.037938
+temperature,the cleaned file holds the frame,"device, hour, weekday, SF, month",1.037737,0.903574,1.191821,0.599976,0.643494,1.0,1.0,1.0,98.780831,0.043814,-0.128353,0.194211
+humidity,kerlink001 received the frame,nothing else,1.116144,1.004469,1.240234,0.041062,0.014837,0.205311,0.074184,0.410623,98.229561,0.181301,0.007738,0.338023
+humidity,the cleaning kept the frame,nothing else,0.500323,0.23705,1.055992,0.06921,0.093337,0.207629,0.280011,0.622886,99.878116,-0.12143,-0.390276,0.006455
+humidity,the cleaned file holds the frame,nothing else,1.053319,0.919112,1.207124,0.455047,0.547816,0.910094,1.0,1.0,98.780831,0.061,-0.105873,0.207073
+humidity,kerlink001 received the frame,"device, hour, weekday, SF",1.134771,1.025317,1.255909,0.014561,0.004555,0.072803,0.022774,0.145606,98.229561,0.206979,0.04296,0.355648
+humidity,the cleaning kept the frame,"device, hour, weekday, SF",0.493664,0.227415,1.071626,0.074251,0.093922,0.222752,0.281767,0.668257,99.878116,-0.124704,-0.411859,0.008137
+humidity,the cleaned file holds the frame,"device, hour, weekday, SF",0.968198,0.846944,1.106812,0.635915,0.705265,1.0,1.0,1.0,98.780831,-0.039541,-0.217159,0.116357
+humidity,kerlink001 received the frame,"device, hour, weekday, SF, month",1.155047,0.992792,1.34382,0.061995,0.079153,0.309977,0.395763,0.619954,98.229561,0.234002,-0.012625,0.446976
+humidity,the cleaning kept the frame,"device, hour, weekday, SF, month",0.269271,0.118622,0.611243,0.001707,0.003211,0.005122,0.009634,0.020486,99.878116,-0.329268,-0.896394,-0.077365
+humidity,the cleaned file holds the frame,"device, hour, weekday, SF, month",0.910594,0.747632,1.109077,0.351881,0.450659,1.0,1.0,1.0,98.780831,-0.118103,-0.404856,0.118585
+pressure,kerlink001 received the frame,nothing else,0.9559,0.900655,1.014534,0.137566,0.159664,0.550265,0.638654,1.0,98.229561,-0.080166,-0.191454,0.024921
+pressure,the cleaning kept the frame,nothing else,1.478088,0.716116,3.050827,0.290574,0.315586,0.581148,0.631173,1.0,99.878116,0.039391,-0.048235,0.0819
+pressure,the cleaned file holds the frame,nothing else,0.963983,0.85631,1.085195,0.543839,0.597899,0.910094,1.0,1.0,98.780831,-0.044976,-0.201671,0.094636
+pressure,kerlink001 received the frame,"device, hour, weekday, SF",0.968397,0.914111,1.025907,0.275259,0.280696,0.904109,0.842089,1.0,98.229561,-0.056721,-0.163132,0.043936
+pressure,the cleaning kept the frame,"device, hour, weekday, SF",1.393239,0.752188,2.580626,0.291652,0.312794,0.583303,0.625587,1.0,99.878116,0.034371,-0.04009,0.074618
+pressure,the cleaned file holds the frame,"device, hour, weekday, SF",0.977785,0.874514,1.093252,0.693228,0.721224,1.0,1.0,1.0,98.780831,-0.027354,-0.172507,0.102831
+pressure,kerlink001 received the frame,"device, hour, weekday, SF, month",0.969817,0.913136,1.030016,0.31854,0.317864,0.95562,0.953591,1.0,98.229561,-0.054095,-0.165156,0.050706
+pressure,the cleaning kept the frame,"device, hour, weekday, SF, month",1.45982,0.909455,2.343244,0.117137,0.114551,0.234274,0.229103,1.0,99.878116,0.038359,-0.012118,0.069833
+pressure,the cleaned file holds the frame,"device, hour, weekday, SF, month",1.017895,0.924077,1.121236,0.719213,0.713953,1.0,1.0,1.0,98.780831,0.021176,-0.098847,0.13039

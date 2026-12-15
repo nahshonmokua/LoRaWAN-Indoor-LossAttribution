@@ -60,3 +60,138 @@ OR per IQR of pressure: the cleaned file holds the frame; nothing else,0.964
 "OR per IQR of pressure: kerlink001 received the frame; device, hour, weekday, SF, month",0.9698
 "OR per IQR of pressure: the cleaning kept the frame; device, hour, weekday, SF, month",1.4598
 "OR per IQR of pressure: the cleaned file holds the frame; device, hour, weekday, SF, month",1.0179
+Holm p over the five readings: co2: kerlink001 received the frame; nothing else,0.5767
+Holm p over the five readings: co2: the cleaning kept the frame; nothing else,0.0
+Holm p over the five readings: co2: the cleaned file holds the frame; nothing else,0.0
+"Holm p over the five readings: co2: kerlink001 received the frame; device, hour, weekday, SF",0.9041
+"Holm p over the five readings: co2: the cleaning kept the frame; device, hour, weekday, SF",0.0
+"Holm p over the five readings: co2: the cleaned file holds the frame; device, hour, weekday, SF",0.0003
+"Holm p over the five readings: co2: kerlink001 received the frame; device, hour, weekday, SF, month",0.636
+"Holm p over the five readings: co2: the cleaning kept the frame; device, hour, weekday, SF, month",0.0
+"Holm p over the five readings: co2: the cleaned file holds the frame; device, hour, weekday, SF, month",0.0261
+Holm p over the five readings: pm25: kerlink001 received the frame; nothing else,1.0
+Holm p over the five readings: pm25: the cleaning kept the frame; nothing else,0.0
+Holm p over the five readings: pm25: the cleaned file holds the frame; nothing else,0.025
+"Holm p over the five readings: pm25: kerlink001 received the frame; device, hour, weekday, SF",1.0
+"Holm p over the five readings: pm25: the cleaning kept the frame; device, hour, weekday, SF",0.0
+"Holm p over the five readings: pm25: the cleaned file holds the frame; device, hour, weekday, SF",0.0001
+"Holm p over the five readings: pm25: kerlink001 received the frame; device, hour, weekday, SF, month",1.0
+"Holm p over the five readings: pm25: the cleaning kept the frame; device, hour, weekday, SF, month",0.0
+"Holm p over the five readings: pm25: the cleaned file holds the frame; device, hour, weekday, SF, month",0.0009
+Holm p over the five readings: temperature: kerlink001 received the frame; nothing else,1.0
+Holm p over the five readings: temperature: the cleaning kept the frame; nothing else,0.5811
+Holm p over the five readings: temperature: the cleaned file holds the frame; nothing else,0.0232
+"Holm p over the five readings: temperature: kerlink001 received the frame; device, hour, weekday, SF",1.0
+"Holm p over the five readings: temperature: the cleaning kept the frame; device, hour, weekday, SF",0.5833
+"Holm p over the five readings: temperature: the cleaned file holds the frame; device, hour, weekday, SF",0.0008
+"Holm p over the five readings: temperature: kerlink001 received the frame; device, hour, weekday, SF, month",1.0
+"Holm p over the five readings: temperature: the cleaning kept the frame; device, hour, weekday, SF, month",0.2968
+"Holm p over the five readings: temperature: the cleaned file holds the frame; device, hour, weekday, SF, month",1.0
+Holm p over the five readings: humidity: kerlink001 received the frame; nothing else,0.2053
+Holm p over the five readings: humidity: the cleaning kept the frame; nothing else,0.2076
+Holm p over the five readings: humidity: the cleaned file holds the frame; nothing else,0.9101
+"Holm p over the five readings: humidity: kerlink001 received the frame; device, hour, weekday, SF",0.0728
+"Holm p over the five readings: humidity: the cleaning kept the frame; device, hour, weekday, SF",0.2228
+"Holm p over the five readings: humidity: the cleaned file holds the frame; device, hour, weekday, SF",1.0
+"Holm p over the five readings: humidity: kerlink001 received the frame; device, hour, weekday, SF, month",0.31
+"Holm p over the five readings: humidity: the cleaning kept the frame; device, hour, weekday, SF, month",0.0051
+"Holm p over the five readings: humidity: the cleaned file holds the frame; device, hour, weekday, SF, month",1.0
+Holm p over the five readings: pressure: kerlink001 received the frame; nothing else,0.5503
+Holm p over the five readings: pressure: the cleaning kept the frame; nothing else,0.5811
+Holm p over the five readings: pressure: the cleaned file holds the frame; nothing else,0.9101
+"Holm p over the five readings: pressure: kerlink001 received the frame; device, hour, weekday, SF",0.9041
+"Holm p over the five readings: pressure: the cleaning kept the frame; device, hour, weekday, SF",0.5833
+"Holm p over the five readings: pressure: the cleaned file holds the frame; device, hour, weekday, SF",1.0
+"Holm p over the five readings: pressure: kerlink001 received the frame; device, hour, weekday, SF, month",0.9556
+"Holm p over the five readings: pressure: the cleaning kept the frame; device, hour, weekday, SF, month",0.2343
+"Holm p over the five readings: pressure: the cleaned file holds the frame; device, hour, weekday, SF, month",1.0
+"change per IQR of co2 (points, 95 % low): kerlink001 received the frame; nothing else",-0.0237
+"change per IQR of co2 (points, 95 % high): kerlink001 received the frame; nothing else",0.1133
+"change per IQR of co2 (points, 95 % low): the cleaning kept the frame; nothing else",-0.1403
+"change per IQR of co2 (points, 95 % high): the cleaning kept the frame; nothing else",-0.0736
+"change per IQR of co2 (points, 95 % low): the cleaned file holds the frame; nothing else",-0.3614
+"change per IQR of co2 (points, 95 % high): the cleaned file holds the frame; nothing else",-0.1544
+"change per IQR of co2 (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF",-0.0379
+"change per IQR of co2 (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF",0.1519
+"change per IQR of co2 (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF",-0.1517
+"change per IQR of co2 (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF",-0.0803
+"change per IQR of co2 (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF",-0.3465
+"change per IQR of co2 (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF",-0.1089
+"change per IQR of co2 (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF, month",-0.0255
+"change per IQR of co2 (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF, month",0.1482
+"change per IQR of co2 (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF, month",-0.1686
+"change per IQR of co2 (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF, month",-0.0883
+"change per IQR of co2 (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.2877
+"change per IQR of co2 (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.0428
+"change per IQR of pm25 (points, 95 % low): kerlink001 received the frame; nothing else",-0.0482
+"change per IQR of pm25 (points, 95 % high): kerlink001 received the frame; nothing else",0.0897
+"change per IQR of pm25 (points, 95 % low): the cleaning kept the frame; nothing else",-0.0814
+"change per IQR of pm25 (points, 95 % high): the cleaning kept the frame; nothing else",-0.0403
+"change per IQR of pm25 (points, 95 % low): the cleaned file holds the frame; nothing else",-0.2141
+"change per IQR of pm25 (points, 95 % high): the cleaned file holds the frame; nothing else",-0.0295
+"change per IQR of pm25 (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF",-0.0857
+"change per IQR of pm25 (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF",0.0541
+"change per IQR of pm25 (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF",-0.0757
+"change per IQR of pm25 (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF",-0.0353
+"change per IQR of pm25 (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF",-0.285
+"change per IQR of pm25 (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF",-0.1008
+"change per IQR of pm25 (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF, month",-0.0782
+"change per IQR of pm25 (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF, month",0.0792
+"change per IQR of pm25 (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF, month",-0.0753
+"change per IQR of pm25 (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF, month",-0.0314
+"change per IQR of pm25 (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.2819
+"change per IQR of pm25 (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.082
+"change per IQR of temperature (points, 95 % low): kerlink001 received the frame; nothing else",-0.1578
+"change per IQR of temperature (points, 95 % high): kerlink001 received the frame; nothing else",0.1835
+"change per IQR of temperature (points, 95 % low): the cleaning kept the frame; nothing else",-0.0387
+"change per IQR of temperature (points, 95 % high): the cleaning kept the frame; nothing else",0.06
+"change per IQR of temperature (points, 95 % low): the cleaned file holds the frame; nothing else",0.0531
+"change per IQR of temperature (points, 95 % high): the cleaned file holds the frame; nothing else",0.2825
+"change per IQR of temperature (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF",-0.2021
+"change per IQR of temperature (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF",0.1384
+"change per IQR of temperature (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF",-0.0364
+"change per IQR of temperature (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF",0.067
+"change per IQR of temperature (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF",0.1078
+"change per IQR of temperature (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF",0.3215
+"change per IQR of temperature (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF, month",-0.2879
+"change per IQR of temperature (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF, month",0.1507
+"change per IQR of temperature (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF, month",-0.291
+"change per IQR of temperature (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF, month",0.0379
+"change per IQR of temperature (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.1284
+"change per IQR of temperature (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF, month",0.1942
+"change per IQR of humidity (points, 95 % low): kerlink001 received the frame; nothing else",0.0077
+"change per IQR of humidity (points, 95 % high): kerlink001 received the frame; nothing else",0.338
+"change per IQR of humidity (points, 95 % low): the cleaning kept the frame; nothing else",-0.3903
+"change per IQR of humidity (points, 95 % high): the cleaning kept the frame; nothing else",0.0065
+"change per IQR of humidity (points, 95 % low): the cleaned file holds the frame; nothing else",-0.1059
+"change per IQR of humidity (points, 95 % high): the cleaned file holds the frame; nothing else",0.2071
+"change per IQR of humidity (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF",0.043
+"change per IQR of humidity (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF",0.3556
+"change per IQR of humidity (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF",-0.4119
+"change per IQR of humidity (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF",0.0081
+"change per IQR of humidity (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF",-0.2172
+"change per IQR of humidity (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF",0.1164
+"change per IQR of humidity (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF, month",-0.0126
+"change per IQR of humidity (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF, month",0.447
+"change per IQR of humidity (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF, month",-0.8964
+"change per IQR of humidity (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF, month",-0.0774
+"change per IQR of humidity (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.4049
+"change per IQR of humidity (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF, month",0.1186
+"change per IQR of pressure (points, 95 % low): kerlink001 received the frame; nothing else",-0.1915
+"change per IQR of pressure (points, 95 % high): kerlink001 received the frame; nothing else",0.0249
+"change per IQR of pressure (points, 95 % low): the cleaning kept the frame; nothing else",-0.0482
+"change per IQR of pressure (points, 95 % high): the cleaning kept the frame; nothing else",0.0819
+"change per IQR of pressure (points, 95 % low): the cleaned file holds the frame; nothing else",-0.2017
+"change per IQR of pressure (points, 95 % high): the cleaned file holds the frame; nothing else",0.0946
+"change per IQR of pressure (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF",-0.1631
+"change per IQR of pressure (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF",0.0439
+"change per IQR of pressure (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF",-0.0401
+"change per IQR of pressure (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF",0.0746
+"change per IQR of pressure (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF",-0.1725
+"change per IQR of pressure (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF",0.1028
+"change per IQR of pressure (points, 95 % low): kerlink001 received the frame; device, hour, weekday, SF, month",-0.1652
+"change per IQR of pressure (points, 95 % high): kerlink001 received the frame; device, hour, weekday, SF, month",0.0507
+"change per IQR of pressure (points, 95 % low): the cleaning kept the frame; device, hour, weekday, SF, month",-0.0121
+"change per IQR of pressure (points, 95 % high): the cleaning kept the frame; device, hour, weekday, SF, month",0.0698
+"change per IQR of pressure (points, 95 % low): the cleaned file holds the frame; device, hour, weekday, SF, month",-0.0988
+"change per IQR of pressure (points, 95 % high): the cleaned file holds the frame; device, hour, weekday, SF, month",0.1304
