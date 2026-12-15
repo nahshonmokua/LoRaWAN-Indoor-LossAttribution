@@ -155,45 +155,45 @@ refused inside them (%),76.5291
 "silences of at least 1 h in the group other, with a device across",31.0
 "their refused minus the day before and after, smallest (points)",-3.463
 "their refused minus the day before and after, largest (points)",6.5687
-all: 95 % 95 % low,1.6367
-all: 95 % 95 % high,1.8523
-"overlap an RX1 slot, kerlink001 tried first: 95 % 95 % low",50.8582
-"overlap an RX1 slot, kerlink001 tried first: 95 % 95 % high",57.8246
-"overlap an RX2 slot, kerlink001 tried first: 95 % 95 % low",18.6062
-"overlap an RX2 slot, kerlink001 tried first: 95 % 95 % high",27.8075
-"overlap either slot, kerlink001 tried first: 95 % 95 % low",31.6461
-"overlap either slot, kerlink001 tried first: 95 % 95 % high",37.7874
-"control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % 95 % low",0.0
-"control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % 95 % high",2.2792
-"control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % 95 % low",0.0
-"control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % 95 % high",1.0919
-"overlap a slot of an uplink with a community gateway tried first, no other slot: 95 % 95 % low",0.0
-"overlap a slot of an uplink with a community gateway tried first, no other slot: 95 % 95 % high",97.5
-"overlap another device's uplink, no slot: 95 % 95 % low",1.3352
-"overlap another device's uplink, no slot: 95 % 95 % high",1.718
-overlap neither a slot nor an uplink: 95 % 95 % low,0.4137
-overlap neither a slot nor an uplink: 95 % 95 % high,0.4516
-"of the frames kerlink001 missed: overlap either slot, kerlink001 tried first: 95 % 95 % low",71.285
-"of the frames kerlink001 missed: overlap either slot, kerlink001 tried first: 95 % 95 % high",74.3509
-"SF12 to SF7, frame before received by community gateways only: 8 transmissions: 95 % 95 % low",19.0614
-"SF12 to SF7, frame before received by community gateways only: 8 transmissions: 95 % 95 % high",22.0199
-"SF12 to SF7, frame before received by kerlink001: 8 transmissions: 95 % 95 % low",0.0893
-"SF12 to SF7, frame before received by kerlink001: 8 transmissions: 95 % 95 % high",0.1276
-"SF7 to SF10, frame before received by community gateways only: 8 transmissions: 95 % 95 % low",0.0939
-"SF7 to SF10, frame before received by community gateways only: 8 transmissions: 95 % 95 % high",0.4997
-"SF7 to SF10, frame before received by kerlink001: 8 transmissions: 95 % 95 % low",0.0009
-"SF7 to SF10, frame before received by kerlink001: 8 transmissions: 95 % 95 % high",0.0046
-"frame before received by community gateways only, D2 past 16 s: run of 8 transmissions: 95 % 95 % low",74.6088
-"frame before received by community gateways only, D2 past 16 s: run of 8 transmissions: 95 % 95 % high",80.5176
-"frame before received by community gateways only, D2 within 16 s: run of 8 transmissions: 95 % 95 % low",1.5869
-"frame before received by community gateways only, D2 within 16 s: run of 8 transmissions: 95 % 95 % high",2.0919
-"frame before received by kerlink001, D2 past 16 s: run of 8 transmissions: 95 % 95 % low",0.3094
-"frame before received by kerlink001, D2 past 16 s: run of 8 transmissions: 95 % 95 % high",0.4143
-"frame before received by kerlink001, D2 within 16 s: run of 8 transmissions: 95 % 95 % low",0.0377
-"frame before received by kerlink001, D2 within 16 s: run of 8 transmissions: 95 % 95 % high",0.0627
-"frame before received by community gateways only, SF12 to SF7, D2 past 16 s: run of 8 transmissions: 95 % 95 % low",74.6088
-"frame before received by community gateways only, SF12 to SF7, D2 past 16 s: run of 8 transmissions: 95 % 95 % high",80.5176
-"frame before received by community gateways only, SF12 to SF7, D2 within 16 s: run of 8 transmissions: 95 % 95 % low",1.7086
-"frame before received by community gateways only, SF12 to SF7, D2 within 16 s: run of 8 transmissions: 95 % 95 % high",2.2249
-"frame before received by community gateways only, SF7 to SF10, D2 within 16 s: run of 8 transmissions: 95 % 95 % low",0.8655
-"frame before received by community gateways only, SF7 to SF10, D2 within 16 s: run of 8 transmissions: 95 % 95 % high",2.1404
+all: 95 % low,1.6367
+all: 95 % high,1.8523
+"overlap an RX1 slot, kerlink001 tried first: 95 % low",50.8582
+"overlap an RX1 slot, kerlink001 tried first: 95 % high",57.8246
+"overlap an RX2 slot, kerlink001 tried first: 95 % low",18.6062
+"overlap an RX2 slot, kerlink001 tried first: 95 % high",27.8075
+"overlap either slot, kerlink001 tried first: 95 % low",31.6461
+"overlap either slot, kerlink001 tried first: 95 % high",37.7874
+"control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % low",0.0
+"control: overlap an RX1 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % high",2.2792
+"control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % low",0.0
+"control: overlap an RX2 slot of an uplink kerlink001 missed, no slot of kerlink001: 95 % high",1.0919
+"overlap a slot of an uplink with a community gateway tried first, no other slot: 95 % low",0.0
+"overlap a slot of an uplink with a community gateway tried first, no other slot: 95 % high",97.5
+"overlap another device's uplink, no slot: 95 % low",1.3352
+"overlap another device's uplink, no slot: 95 % high",1.718
+overlap neither a slot nor an uplink: 95 % low,0.4137
+overlap neither a slot nor an uplink: 95 % high,0.4516
+"of the frames kerlink001 missed: overlap either slot, kerlink001 tried first: 95 % low",71.285
+"of the frames kerlink001 missed: overlap either slot, kerlink001 tried first: 95 % high",74.3509
+"SF12 to SF7, frame before received by community gateways only: 8 transmissions: 95 % low",19.0614
+"SF12 to SF7, frame before received by community gateways only: 8 transmissions: 95 % high",22.0199
+"SF12 to SF7, frame before received by kerlink001: 8 transmissions: 95 % low",0.0893
+"SF12 to SF7, frame before received by kerlink001: 8 transmissions: 95 % high",0.1276
+"SF7 to SF10, frame before received by community gateways only: 8 transmissions: 95 % low",0.0939
+"SF7 to SF10, frame before received by community gateways only: 8 transmissions: 95 % high",0.4997
+"SF7 to SF10, frame before received by kerlink001: 8 transmissions: 95 % low",0.0009
+"SF7 to SF10, frame before received by kerlink001: 8 transmissions: 95 % high",0.0046
+"frame before received by community gateways only, D2 past 16 s: run of 8 transmissions: 95 % low",74.6088
+"frame before received by community gateways only, D2 past 16 s: run of 8 transmissions: 95 % high",80.5176
+"frame before received by community gateways only, D2 within 16 s: run of 8 transmissions: 95 % low",1.5869
+"frame before received by community gateways only, D2 within 16 s: run of 8 transmissions: 95 % high",2.0919
+"frame before received by kerlink001, D2 past 16 s: run of 8 transmissions: 95 % low",0.3094
+"frame before received by kerlink001, D2 past 16 s: run of 8 transmissions: 95 % high",0.4143
+"frame before received by kerlink001, D2 within 16 s: run of 8 transmissions: 95 % low",0.0377
+"frame before received by kerlink001, D2 within 16 s: run of 8 transmissions: 95 % high",0.0627
+"frame before received by community gateways only, SF12 to SF7, D2 past 16 s: run of 8 transmissions: 95 % low",74.6088
+"frame before received by community gateways only, SF12 to SF7, D2 past 16 s: run of 8 transmissions: 95 % high",80.5176
+"frame before received by community gateways only, SF12 to SF7, D2 within 16 s: run of 8 transmissions: 95 % low",1.7086
+"frame before received by community gateways only, SF12 to SF7, D2 within 16 s: run of 8 transmissions: 95 % high",2.2249
+"frame before received by community gateways only, SF7 to SF10, D2 within 16 s: run of 8 transmissions: 95 % low",0.8655
+"frame before received by community gateways only, SF7 to SF10, D2 within 16 s: run of 8 transmissions: 95 % high",2.1404
