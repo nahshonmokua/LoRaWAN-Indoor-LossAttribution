@@ -25,3 +25,10 @@ attempt period (s),60.0481
 old schedule: placed attempts without a frame at the other positions,82233
 of them in runs of 6 or more,63841
 of them where kerlink001 missed the frame before or after,52271
+"ED1, 30 May to 4 June 2025 (UTC): frames received by kerlink001",5093
+"of them weak, at least 30 dB below ED1's usual level",591
+"ED1's usual level, median RSSI at kerlink001 on the other days (dBm)",-52.0
+median RSSI of the weak frames (dBm),-100.0
+weak frames below the usual level by (dB),48.0
+weak frames a community gateway received,1
+other frames of these days a community gateway received (%),97.9343

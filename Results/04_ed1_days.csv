@@ -1,0 +1,9 @@
+day,frames received by kerlink001,weak frames,weak frames (%),median RSSI of weak frames (dBm),highest SNR of weak frames (dB),weak frames a community gateway received,other frames a community gateway received (%)
+2025-05-30,1046,48,4.5889,-102.0,-9.0,0,97.996
+2025-05-31,702,115,16.3818,-100.0,-9.5,1,97.4446
+2025-06-01,779,172,22.0796,-102.0,-8.5,0,98.0231
+2025-06-02,781,111,14.2125,-100.0,-9.5,0,97.6119
+2025-06-03,735,110,14.966,-100.0,-8.5,0,98.56
+2025-06-04,1050,35,3.3333,-100.0,-9.8,0,97.931
+all six days,5093,591,11.6042,-100.0,-8.5,1,97.9343
+other days of the year,434722,518,0.1192,-86.0,13.5,446,86.671
