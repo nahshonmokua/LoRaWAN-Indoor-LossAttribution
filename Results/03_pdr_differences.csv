@@ -1,5 +1,5 @@
 higher,lower,difference (points),95 % low,95 % high
-"cleaned file, per frame","cleaned file, per attempt",7.3454,6.0345,8.6421
-"cleaned file, outside silences","cleaned file, per frame",6.8449,2.3884,12.9198
-"link to kerlink001, outside silences","cleaned file, outside silences",0.1247,0.0838,0.1733
-"network, outside network silences","link to kerlink001, outside silences",1.0861,0.9662,1.196
+"cleaned file, per frame","cleaned file, per attempt",7.3454,6.613,8.023
+"cleaned file, outside silences","cleaned file, per frame",6.8449,2.7176,12.7749
+"link to kerlink001, outside silences","cleaned file, outside silences",0.1247,0.0852,0.1766
+"network, outside network silences","link to kerlink001, outside silences",1.0861,0.981,1.1747

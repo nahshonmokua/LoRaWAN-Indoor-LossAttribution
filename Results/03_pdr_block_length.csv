@@ -1,26 +1,26 @@
 block (days),view,95 % low,95 % high,width (points)
-1,"cleaned file, per attempt",82.1642,86.6456,4.4814
-1,"cleaned file, per frame",89.4329,94.0693,4.6364
-1,"cleaned file, outside silences",98.6601,98.856,0.1959
-1,"link to kerlink001, outside silences",98.7969,98.9664,0.1695
-1,"network, outside network silences",99.9543,99.9863,0.032
-3,"cleaned file, per attempt",80.5979,87.8268,7.229
-3,"cleaned file, per frame",87.6825,95.3017,7.6192
-3,"cleaned file, outside silences",98.6415,98.8744,0.2329
-3,"link to kerlink001, outside silences",98.7862,98.9809,0.1947
-3,"network, outside network silences",99.9478,99.989,0.0412
-7,"cleaned file, per attempt",79.1745,88.6892,9.5148
-7,"cleaned file, per frame",85.9057,96.3297,10.424
-7,"cleaned file, outside silences",98.6255,98.9,0.2745
-7,"link to kerlink001, outside silences",98.771,99.0062,0.2352
-7,"network, outside network silences",99.9422,99.9892,0.0469
-14,"cleaned file, per attempt",78.3132,89.1391,10.8259
-14,"cleaned file, per frame",85.1644,96.8333,11.6689
-14,"cleaned file, outside silences",98.612,98.9407,0.3287
-14,"link to kerlink001, outside silences",98.7541,99.0414,0.2872
-14,"network, outside network silences",99.9437,99.9906,0.0469
-28,"cleaned file, per attempt",78.2914,88.8726,10.5812
-28,"cleaned file, per frame",85.0157,96.97,11.9543
-28,"cleaned file, outside silences",98.5802,98.9737,0.3935
-28,"link to kerlink001, outside silences",98.7265,99.0714,0.3449
-28,"network, outside network silences",99.9469,99.9917,0.0447
+1,"cleaned file, per attempt",82.3686,86.6269,4.2583
+1,"cleaned file, per frame",89.5555,94.1321,4.5766
+1,"cleaned file, outside silences",98.6644,98.8491,0.1848
+1,"link to kerlink001, outside silences",98.7985,98.9611,0.1626
+1,"network, outside network silences",99.9534,99.9864,0.033
+3,"cleaned file, per attempt",80.5649,87.4769,6.9121
+3,"cleaned file, per frame",87.7488,94.9767,7.2279
+3,"cleaned file, outside silences",98.6592,98.8621,0.203
+3,"link to kerlink001, outside silences",98.7951,98.9779,0.1828
+3,"network, outside network silences",99.9461,99.9882,0.0421
+7,"cleaned file, per attempt",79.0351,88.4285,9.3934
+7,"cleaned file, per frame",85.9412,96.0759,10.1347
+7,"cleaned file, outside silences",98.6573,98.8794,0.2221
+7,"link to kerlink001, outside silences",98.796,98.9895,0.1935
+7,"network, outside network silences",99.9432,99.9893,0.0461
+14,"cleaned file, per attempt",77.8038,89.0959,11.2921
+14,"cleaned file, per frame",84.4451,96.6483,12.2033
+14,"cleaned file, outside silences",98.6453,98.9075,0.2622
+14,"link to kerlink001, outside silences",98.7852,99.014,0.2288
+14,"network, outside network silences",99.9506,99.9914,0.0408
+28,"cleaned file, per attempt",77.4627,89.2857,11.8231
+28,"cleaned file, per frame",83.9039,96.8631,12.9592
+28,"cleaned file, outside silences",98.6416,98.9172,0.2756
+28,"link to kerlink001, outside silences",98.7862,99.018,0.2318
+28,"network, outside network silences",99.9628,99.9927,0.0299

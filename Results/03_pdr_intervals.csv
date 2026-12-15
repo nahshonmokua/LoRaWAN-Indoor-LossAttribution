@@ -1,6 +1,6 @@
 view,PDR (%),95 % low,95 % high,width (points),binomial 95 % half-width (points)
-"cleaned file, per attempt",84.5706,79.1745,88.6892,9.5148,0.0399
-"cleaned file, per frame",91.916,85.9057,96.3297,10.424,0.0314
-"cleaned file, outside silences",98.7609,98.6255,98.9,0.2745,0.0132
-"link to kerlink001, outside silences",98.8856,98.771,99.0062,0.2352,0.0125
-"network, outside network silences",99.9717,99.9422,99.9892,0.0469,0.002
+"cleaned file, per attempt",84.5706,79.0351,88.4285,9.3934,0.0399
+"cleaned file, per frame",91.916,85.9412,96.0759,10.1347,0.0314
+"cleaned file, outside silences",98.7609,98.6573,98.8794,0.2221,0.0132
+"link to kerlink001, outside silences",98.8856,98.796,98.9895,0.1935,0.0125
+"network, outside network silences",99.9717,99.9432,99.9893,0.0461,0.002
