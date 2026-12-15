@@ -43,18 +43,18 @@ own counter: overlap neither a slot nor an uplink: kerlink001 missed (%),0.433
 own counter: frames kerlink001 missed that overlap one of its slots (%),72.91
 frames kerlink001 received,2663626.0
 "of them, kerlink001 tried first",2663558.0
-"own counter, one slot, SF12 to SF7, RX1: frames",21885.0
-"own counter, one slot, SF12 to SF7, RX1 and RX2: frames",7263.0
-"own counter, one slot, SF12 to SF7, RX2: frames",19008.0
-"own counter, one slot, SF7 to SF10, RX1: frames",3386.0
-"own counter, one slot, SF7 to SF10, RX1 and RX2: frames",1.0
-"own counter, one slot, SF7 to SF10, RX2: frames",8476.0
-"own counter, one slot, SF12 to SF7, RX1: missed (%)",44.748
-"own counter, one slot, SF12 to SF7, RX1 and RX2: missed (%)",62.853
-"own counter, one slot, SF12 to SF7, RX2: missed (%)",16.398
-"own counter, one slot, SF7 to SF10, RX1: missed (%)",94.389
-"own counter, one slot, SF7 to SF10, RX1 and RX2: missed (%)",100.0
-"own counter, one slot, SF7 to SF10, RX2: missed (%)",1.286
+"own counter, one uplink, SF12 to SF7, RX1: frames",21885.0
+"own counter, one uplink, SF12 to SF7, RX1 and RX2: frames",7263.0
+"own counter, one uplink, SF12 to SF7, RX2: frames",19008.0
+"own counter, one uplink, SF7 to SF10, RX1: frames",3386.0
+"own counter, one uplink, SF7 to SF10, RX1 and RX2: frames",1.0
+"own counter, one uplink, SF7 to SF10, RX2: frames",8476.0
+"own counter, one uplink, SF12 to SF7, RX1: missed (%)",44.748
+"own counter, one uplink, SF12 to SF7, RX1 and RX2: missed (%)",62.853
+"own counter, one uplink, SF12 to SF7, RX2: missed (%)",16.398
+"own counter, one uplink, SF7 to SF10, RX1: missed (%)",94.389
+"own counter, one uplink, SF7 to SF10, RX1 and RX2: missed (%)",100.0
+"own counter, one uplink, SF7 to SF10, RX2: missed (%)",1.286
 "late frames, first transmission under an acknowledgment of kerlink001 (%)",57.71
 frames on time under an acknowledgment of kerlink001 (%),2.65
 "frames with one attempt and one frame on either side, SF7-SF10",2103980.0
