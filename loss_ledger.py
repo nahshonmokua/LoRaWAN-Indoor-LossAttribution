@@ -24,6 +24,7 @@ GATEWAY_NAMES = {"kerlink001": "kerlink", "eui-a84041ffff22def8": "def8", "eui-a
                                                              # with more than a few dozen frames; two others received 47 between them
 SLOTS = [f"uplink_message_rx_metadata_{i}_gateway_ids_gateway_id" for i in range(4)]
 THRESHOLD = 4                                                # minutes of silence of all six devices that make a shared silence
+SCHEDULE_DAY = (pd.Timestamp("2025-07-04", tz="UTC") - START).days  # day 276: the sketch was updated on 4 July 2025 (UTC); from this day the second schedule
 READINGS = ["co2", "pm25", "temperature", "humidity", "pressure"]   # the sensor readings in each payload: ppm, ug/m3, degC, % RH, hPa
 
 RAW_COLUMNS = {"time": "db_time", "received_at": "received_at", "end_device_ids_device_id": "device",
@@ -254,17 +255,22 @@ def per_day(day, values=None):
     return np.bincount(day, weights=values, minlength=(END - START).days)
 
 
-def block_bootstrap(counts, block=7, draws=2000, seed=20261215):
-    """Moving-block bootstrap over the days of the year (Kuensch 1989): each draw joins blocks of `block` consecutive days, each
-    starting on a day drawn at random, into a year of the same length and sums `counts` (one row per day, one column per count)
-    over it. Every column is summed over the same days, so that ratios of columns and their differences come from the same
-    years. Returns one row per draw."""
+def block_bootstrap(counts, block=7, draws=2000, seed=20261215, split=SCHEDULE_DAY):
+    """Moving-block bootstrap over the days of the year (Kuensch 1989), within each SF schedule: each draw joins blocks of `block`
+    consecutive days, each starting on a day drawn at random among the days of the first schedule (before `split`), into a stretch
+    as long as that schedule, and blocks drawn among the days of the second schedule (from `split` on) into the rest, so that every
+    draw holds the days of each schedule in their real number; it sums `counts` (one row per day, one column per count) over the
+    year so drawn. Every column is summed over the same days, so that ratios of columns and their differences come from the same
+    years. The day of the update, 4 July 2025, counts with the second schedule. Returns one row per draw."""
     counts = np.asarray(counts, float)
-    n = len(counts)
     rng = np.random.default_rng(seed)
-    starts = rng.integers(0, n - block + 1, size=(draws, -(-n // block)))
-    days = (starts[:, :, None] + np.arange(block)).reshape(draws, -1)[:, :n]
-    return np.stack([counts[d].sum(axis=0) for d in days])
+    total = 0
+    for part in (counts[:split], counts[split:]):
+        n = len(part)
+        starts = rng.integers(0, n - block + 1, size=(draws, -(-n // block)))
+        days = (starts[:, :, None] + np.arange(block)).reshape(draws, -1)[:, :n]
+        total = total + np.stack([part[d].sum(axis=0) for d in days])
+    return total
 
 
 def draft_reconstruction(clean, minutes=THRESHOLD):
