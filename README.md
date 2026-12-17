@@ -1,17 +1,38 @@
 # Packet loss attribution in an indoor LoRaWAN deployment
 
-Where every send attempt of a year-long indoor LoRaWAN deployment ended: no frame sent, lost on the radio links, stored through which gateway, kept by the data cleaning or not.
-
 [![Dataset](https://img.shields.io/badge/dataset-Zenodo-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.15349730)
 [![Data paper](https://img.shields.io/badge/data%20paper-IEEE%20Access-00629B?logo=ieee&logoColor=white)](https://doi.org/10.1109/ACCESS.2025.3569164)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-3DA639)](LICENSE)
 
-Six end devices on one office floor at the University of Siegen attempted a confirmed uplink about once a minute from 1 October 2024 to 30 September 2025. Each payload carries a counter of the device's send attempts; the LoRaWAN header carries the frame counter. The project gateway kerlink001 and community gateways of The Things Network received the uplinks. Comparing the two counters, and kerlink001's record with the record of every gateway, books each of the 3,145,617 send attempts to one stage ([`Results/03_ledger.csv`](Results/03_ledger.csv)):
+[Approach](#approach) · [Findings](#findings) · [Reproduce](#reproduce) · [Notebooks](#notebooks) · [Data](#data) · [Cite and credit](#cite-and-credit)
 
-| Stage | Attempts | Share (%) |
+Where did each send attempt of a year-long indoor LoRaWAN deployment end: refused by the device's modem, lost on a radio link, lost after the gateways, or removed by the data cleaning? Booking all 3,145,617 attempts to one stage each shows why the packet delivery ratio (PDR) of one deployment ranges from 84.57&nbsp;% to 99.972&nbsp;%, depending on what is counted as sent and as delivered.
+
+<p align="center"><img src="Figures/year_by_device_and_day.svg" width="900" alt="Two heat maps over the year, one row per end device and one column per day: the share of attempts that the modem refused, and the share of frames that no gateway stored"></p>
+
+<sub>(a) Attempts that the modem refused, as a share of the device's attempts that day. (b) Frames that no gateway stored, as a share of the frames transmitted that day. Gray: a day of which less than half lies within a session of the device. Days are in UTC. Notebook 07 draws the figure.</sub>
+
+## Approach
+
+Six end devices, ED0 to ED5, on one office floor at the University of Siegen sent a confirmed uplink about once a minute from 1 October 2024 to 30 September 2025, received by the project gateway kerlink001 and by community gateways of The Things Network. The devices cycled through the spreading factors (SF), five attempts at each, from SF12 down to SF7 until 4 July 2025 and from SF7 up to SF10 afterwards. The payload carries the device's count of send attempts *p*, the LoRaWAN header the frame counter *f*. Between two stored frames of a device, Δ*f* − 1 frames were transmitted but not stored, and Δ*p* − Δ*f* attempts sent no frame. The counters and three records of the same uplinks place every loss:
+
+| Compared | Separates |
+|---|---|
+| attempt counter and frame counter | attempts that the modem refused from frames lost after transmission |
+| kerlink001's record and the record of every gateway | frames lost on the link to kerlink001 from frames that no gateway stored |
+| silences of at least 4&nbsp;min with no frame from any device | losses after the gateways from losses on the radio links |
+| kerlink001's record before and after the data cleaning | frames that the cleaning removed from frames never received |
+
+The numbers describe one floor, six devices and one project gateway over one year.
+
+## Findings
+
+Each send attempt ends in one class ([`03_ledger`](Results/03_ledger.csv)):
+
+| Where the attempt ended | Attempts | % |
 |---|---:|---:|
-| No frame sent | 251,379 | 7.99 |
+| No frame sent (refused by the modem) | 251,379 | 7.99 |
 | Stored via kerlink001, kept by the cleaning | 2,660,268 | 84.57 |
 | Stored via kerlink001, removed by the cleaning | 3,358 | 0.11 |
 | Stored via community gateways only, kerlink001 silent | 1,304 | 0.04 |
@@ -20,68 +41,67 @@ Six end devices on one office floor at the University of Siegen attempted a conf
 | Not stored, kerlink001 silence | 316 | 0.01 |
 | Not stored, lost on every link | 447 | 0.01 |
 
-## Results
+The PDR depends on what is counted ([`03_pdr_intervals`](Results/03_pdr_intervals.csv)):
 
-- **Delivery outside silences.** Of the frames transmitted outside the silences, 98.76 % [98.66, 98.88] are in kerlink001's cleaned file, 98.89 % [98.80, 98.99] reached kerlink001, and 99.972 % [99.943, 99.989] reached the database through some gateway; of all attempts, the cleaned file holds 84.57 % [79.04, 88.43]. The 95 % intervals come from a moving-block bootstrap over the days of the year, with blocks of 7 days drawn within each SF schedule, since the refused share changed with the schedule: losses come in bursts and silences last up to 8.3 days, so binomial intervals, at most ±0.04 points, would be far too narrow. With silences of 2 to 60 min instead of 4 min, these ratios stay within 98.54 to 98.77 %, 98.67 to 98.89 % and 99.75 to 99.98 % ([`03_pdr_views.csv`](Results/03_pdr_views.csv), [`03_pdr_intervals.csv`](Results/03_pdr_intervals.csv), [`03_threshold_sensitivity.csv`](Results/03_threshold_sensitivity.csv)).
-- **Pass rates and availability.** The share of the attempts in the cleaned file is the product of five pass rates, each over the attempts that passed the stage before: transmitted by the modem 92.01 %, sent outside a network silence 93.13 %, stored by a gateway 99.972 %, received by kerlink001 98.85 %, kept by the cleaning 99.87 %. The network record was available for 93.08 % of the year (114 silences, median 0.39 h, longest 199.7 h), kerlink001's record for 92.83 % (80 silences, median 0.66 h) ([`03_pass_rates.csv`](Results/03_pass_rates.csv), [`03_availability.csv`](Results/03_availability.csv)).
-- **Silences.** Each of the 199,737 frames that no gateway stored is placed in time between the stored frames around it and booked by the silence that holds its time: 198,974 (99.62 %) to the 114 network silences, periods of at least 4 min in which nothing from any device reached the database (606 h in all), 316 to silences of kerlink001's record alone, and 447 to loss on every link, a class that also holds any frame lost after the gateways in a gap shorter than 4 min. In 74 of kerlink001's 80 silences (589 of 628 h) no community gateway delivered anything either; in the other 6 (38.9 h) community gateways delivered frames during at least part of the time ([`02_record_views.csv`](Results/02_record_views.csv), [`03_kerlink001_silences.csv`](Results/03_kerlink001_silences.csv)).
-- **Refusals during the silences.** A device whose uplink is not acknowledged transmits it again, and its modem refuses new attempts meanwhile. In the 6 silences of kerlink001's record during which community gateways stored frames (38.9 h), the modems refused 76.5 % of the attempts. In the network silences outside these, 96.9 % of the silent time, they refused 9.94 % of the attempts under the old schedule and 0.50 % under the new, against 10.12 % and 0.29 % in the day before and after, which indicates that the devices were acknowledged and the network server received the frames that the database lacks ([`06_silence_refusals.csv`](Results/06_silence_refusals.csv), [`06_summary.csv`](Results/06_summary.csv)).
-- **The cleaned file's clock.** The cleaned file is timed by the database write, which follows the reception by a median of 27 ms but by up to 15 min around outages. In 4 outages, frames written late split a silence in two, so the cleaned file shows 84 interruptions where the same frames, timed by their reception, show 80 silences ([`03_cleaned_file_clock.csv`](Results/03_cleaned_file_clock.csv)).
-- **Attempts without a frame.** Until 4 July 2025, while the devices stepped from SF12 down to SF7, 10.45 % of the attempts sent no frame; afterwards, stepping from SF7 up to SF10, 0.33 %. The fourth SF12 attempt and the second SF11 attempt of the 30-attempt cycle sent a frame 3 times each in those nine months. A duty cycle of 1 % per sub-band, with a frame held until a sub-band opens and an attempt refused while a frame is held, predicts exactly these two refusals and the spacing of the frames around them to within 0.18 s ([`04_by_schedule.csv`](Results/04_by_schedule.csv), [`04_timing.csv`](Results/04_timing.csv)). On 21 of the 2,190 device-days the modem refused more than 20 % of a device's attempts: ED1 to ED5 on 25 to 27 June 2025, when kerlink001's record was silent for most of the time, and ED1 from 30 May to 4 June 2025, when 591 of the 5,093 frames that kerlink001 received from it arrived about 48 dB below its usual level and all but one reached no community gateway, which indicates an intermittent fault at the device ([`07_year_by_device_and_day.csv`](Results/07_year_by_device_and_day.csv), [`04_ed1_days.csv`](Results/04_ed1_days.csv)).
-- **The frames kerlink001 misses.** Outside kerlink001's silences, kerlink001 lacks 1.77 % of the frames of ED0 to ED4 that a community gateway received. The network server tries the gateways that received an uplink in the order of their adjusted RSSI and sends the acknowledgment through the first that can schedule it; kerlink001 comes first for all but 68 of the 2,663,626 frames it received. On kerlink001's own concentrator counter, onto which a frame it missed is placed through the counter of a community gateway that received it, kerlink001 lacks 54.3 % [51.4, 56.6] of the frames that overlap the first-window slot of its acknowledgment of another device's uplink, 23.2 % [19.6, 26.8] of those under a second-window slot, none of the 160 and 336 frames under the slots of uplinks that it did not receive (95 % upper bounds 2.3 % and 1.1 %), and 0.43 % [0.41, 0.45] of those that overlap neither a slot nor another device's uplink. Under the new schedule, it lacks 94.4 % of the frames that overlap only the first-window slot of one uplink and 1.3 % of those that overlap only its second-window slot. Under the old schedule, among the frames at SF7 to SF9, these shares are 88.7 % and 3.9 % for an uplink at SF7 and 32.3 % and 99.3 % for one at SF12, which is consistent with acknowledgments sent in the first window whenever kerlink001 could schedule them there, and in the second otherwise; of the frames at SF11 and SF12 that overlap only the first-window slot of an uplink at SF7, 41 ms long, it lacks 4.6 %. Of the 29,166 frames it lacks that could be placed, 72.9 % overlap one of its slots. Timed by the network server's clock instead, the shares are 54.6 % and 0.45 %. A frame whose first transmission no gateway receives is sent again 7 to 9 s later and stored late: 14,604 of the 2,103,980 frames at SF7 to SF10 with one attempt and one frame on either side, ED5 included. Their first transmissions, placed 6 to 12 s earlier, overlap an acknowledgment slot of another device's uplink in either window, by the server's clock, in 57.7 % of cases, against 2.65 % for the frames stored on time. On the frames that kerlink001 alone received, its copies reach the network server a median 32 ms after reception and 0.045 % of them later than 0.2 s, so the server's 200 ms merging window loses almost none ([`06_own_counter.csv`](Results/06_own_counter.csv), [`06_own_counter_by_sf.csv`](Results/06_own_counter_by_sf.csv), [`06_intervals.csv`](Results/06_intervals.csv), [`06_overlap.csv`](Results/06_overlap.csv), [`06_late_frames.csv`](Results/06_late_frames.csv), [`06_latency.csv`](Results/06_latency.csv)).
-- **Runs of attempts without a frame.** The modem transmits an unacknowledged confirmed uplink up to 8 times and refuses new attempts meanwhile. A model of this, with the duty cycle of the two sub-bands, gives the lengths of the run that can follow a frame at each position of the SF cycle, for a frame acknowledged at its first to eighth transmission or never. Of the 233,849 attempts without a frame between frames with consecutive frame counters, 97.4 % lie in runs of a length that the model gives. Until 4 July 2025, a run that only a full sequence of 8 transmissions explains follows 20.5 % [19.0, 21.9] of the frames received by community gateways only and 0.10 % [0.09, 0.13] of the frames kerlink001 received, counting the frames whose next frame counter arrived. The Things Stack accepts a repeated confirmed uplink as a retransmission only within 16 s of the last transmission of the frame that it accepted, and at most five transmissions of a frame from a device registered as LoRaWAN 1.0.3 or earlier (the modem firmware implements 1.0.2, the version under which the console shows `pilotdevice02` registered). In the duty-cycle model, the second transmission comes past 16 s at 8 positions of the old cycle. After a frame that only community gateways received, outside kerlink001's silences, the run of 8 transmissions follows 77.2 % [74.3, 80.2] of the frames at these positions and 1.8 % [1.6, 2.1] at the 40 positions where the second transmission comes within 16 s (at SF12 and SF10, which have positions of both kinds, 57 to 92 % against 3 to 5 %); at the 8 positions, its share is 88 to 89 % where the gateway tried first received the frame at an SNR below −9 dB and 30 % where it received it above 0 dB ([`06_runs_by_model.csv`](Results/06_runs_by_model.csv), [`06_runs_by_position.csv`](Results/06_runs_by_position.csv), [`06_retransmission_limit.csv`](Results/06_retransmission_limit.csv), [`06_ack_failure_by_snr.csv`](Results/06_ack_failure_by_snr.csv)).
-- **The indoor environment.** Every frame carries five sensor readings: CO<sub>2</sub>, PM<sub>2.5</sub>, temperature, relative humidity and pressure. Logistic models give the odds ratio of delivery per interquartile range of each reading, with nothing else held fixed, with the device, the local hour, the weekday and the SF held fixed, and with the calendar month held fixed as well; the odds ratios below are those with all of these held fixed unless noted. Whether kerlink001 received a frame is asked of the 1,667,948 frames of ED0 to ED4 that a community gateway received, because a frame that kerlink001 missed is in the record only if a community gateway received it. Its reception shows no association with CO<sub>2</sub>, PM<sub>2.5</sub>, temperature or pressure in any of the models: the odds ratios lie between 0.96 and 1.04, and every 95 % interval includes 1. Its association with humidity is not robust (1.13, 1.03 to 1.26, without the month; 1.16, 0.99 to 1.34, with it; with Holm's correction over the five readings, p = 0.073 with days as clusters, 0.023 with weeks, and 0.31 with the month held fixed): kerlink001 missed 1.53 % of these frames in the most humid fifth against 1.91 % in the driest. The cleaning, which screens the sensor readings for outliers, kept a frame that kerlink001 received less often at higher CO<sub>2</sub> (0.49, 0.42 to 0.58) and PM<sub>2.5</sub> (0.70, 0.62 to 0.79): it removed 0.37 % of the frames in the highest fifth of CO<sub>2</sub> against 0.04 % in the lowest, and 0.36 % against 0.01 % for PM<sub>2.5</sub>. The cleaned file therefore holds fewer frames at higher CO<sub>2</sub> (0.88, 0.81 to 0.97) and PM<sub>2.5</sub> (0.87, 0.81 to 0.94). Without the month held fixed, it also holds more frames at higher temperature (1.22, 1.10 to 1.36), which comes from the community gateways and not from the links: they received between 28 % and 95 % of the frames of ED0 to ED4 from month to month, and over the twelve months that share correlates at 0.87 with the share of all frames that kerlink001 did not receive, and at 0.10 with the share among the frames that a community gateway received. Read as a change of the share received, a rise of 110 ppm CO<sub>2</sub> changes kerlink001's reception by −0.04 to +0.15 percentage points (95 %) ([`05_models.csv`](Results/05_models.csv), [`05_models_corrected.csv`](Results/05_models_corrected.csv), [`05_fifths.csv`](Results/05_fifths.csv), [`05_months.csv`](Results/05_months.csv)).
+| Counted as sent | Counted as delivered | PDR (%) | 95&nbsp;% interval |
+|---|---|---:|---|
+| every attempt | in the cleaned file | 84.57 | 79.04 to 88.43 |
+| every frame transmitted | in the cleaned file | 91.92 | 85.94 to 96.08 |
+| frames outside kerlink001's and the network's silences | in the cleaned file | 98.76 | 98.66 to 98.88 |
+| frames outside kerlink001's and the network's silences | received by kerlink001 | 98.89 | 98.80 to 98.99 |
+| frames outside the network's silences | stored through any gateway | 99.972 | 99.943 to 99.989 |
 
-## Quick start
+The 95&nbsp;% intervals come from a moving-block bootstrap over the days, with blocks of 7&nbsp;days drawn within each SF schedule, since losses come in bursts (binomial intervals would span at most ±0.04 points). With silences of 2 to 60&nbsp;min instead of 4&nbsp;min, the last three ratios stay within 98.54 to 98.77&nbsp;%, 98.67 to 98.89&nbsp;% and 99.75 to 99.98&nbsp;% ([`03_threshold_sensitivity`](Results/03_threshold_sensitivity.csv)).
 
-From the repository folder:
+- **Silences.** The network record has 114 silences, 606&nbsp;h in all. A modem refuses new attempts while it retransmits an unacknowledged uplink. During 96.9&nbsp;% of the silent time, the modems refused 9.94&nbsp;% and 0.50&nbsp;% of the attempts under the two SF schedules, against 10.12&nbsp;% and 0.29&nbsp;% in the 24&nbsp;h before and after, which indicates that the network server received and acknowledged the frames that the database lacks ([`06_summary`](Results/06_summary.csv)).
+- **Refusals.** Under the first schedule, 10.45&nbsp;% of the attempts sent no frame, and under the second, 0.33&nbsp;%. A model of a duty cycle of 1&nbsp;% per sub-band predicts that the fourth attempt at SF12 and the second at SF11 of the first schedule's cycle send no frame, and each sent a frame only 3 times. It also predicts the spacing of the frames at every position to within 0.18&nbsp;s ([`04_timing`](Results/04_timing.csv)).
+- **Acknowledgments.** The network server tries kerlink001 first to acknowledge all but 68 of the 2,663,626 frames that kerlink001 received. On its own concentrator counter, kerlink001 lacks 54.3&nbsp;% [51.4, 56.6] of the frames that overlap the first receive-window slot of such an acknowledgment. It lacks 0.43&nbsp;% [0.41, 0.45] of the frames that overlap neither a slot nor another uplink, and none of the 496 frames under the slots of uplinks that it did not receive. This is consistent with a gateway that cannot receive while it transmits ([`06_intervals`](Results/06_intervals.csv)).
+- **Indoor air.** With or without the device, hour, weekday, SF and month held fixed, whether kerlink001 received a frame shows no association with CO<sub>2</sub>, PM<sub>2.5</sub>, temperature or pressure, with odds ratios per interquartile range of 0.96 to 1.04 and every 95&nbsp;% interval including 1 (1,667,948 frames of ED0 to ED4 that a community gateway received). For humidity, the odds ratio of 1.13 [1.03, 1.26] with the device, hour, weekday and SF held fixed becomes 1.16 [0.99, 1.34] once the month is held fixed as well. The cleaning, which screens the sensor readings for outliers, removed 0.37&nbsp;% of the frames in the highest fifth of CO<sub>2</sub> against 0.04&nbsp;% in the lowest ([`05_models`](Results/05_models.csv), [`05_fifths`](Results/05_fifths.csv)).
+
+## Reproduce
 
 ```bash
-python3.12 -m venv .venv && source .venv/bin/activate && python -m pip install -r requirements.txt
-python -m ipykernel install --user --name lorawan-loss-ledger --display-name "Python (LoRaWAN loss ledger)"
-bash get_data.sh    # the three dataset files (5.6 GB) into ../all_data_files/, checked by MD5
-bash run_all.sh     # the seven notebooks in order, in place; about 12 min
+python3.12 -m venv .venv && source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name lorawan-loss-ledger \
+    --display-name "Python (LoRaWAN loss ledger)"
+bash get_data.sh    # three dataset files, 5.6 GB, into ../all_data_files/
+bash run_all.sh     # the seven notebooks in order, in place
 ```
 
-The executed notebooks and the files in `Results/` and `Figures/` hold the reported run, so the results can be read without running anything.
-
-## Data
-
-`get_data.sh` downloads three files of the [Zenodo record](https://doi.org/10.5281/zenodo.15349730) into `../all_data_files/`, beside the repository, and checks them; a file already there with the right checksum is kept.
-
-| Local name | Zenodo file | Version | Size | MD5 | Holds |
-|---|---|---|---:|---|---|
-| `unsorted_combined_measurements_data.csv` | `1.unsorted_combined_measurements_data.csv` | [3](https://doi.org/10.5281/zenodo.23127026) | 2.86 GB | `fc595b7e2ec0fb66a17a9d7d27d77652` | every uplink, with the gateways that received it (up to four) |
-| `combined_measurements_data.csv` | `1.combined_measurements_data.csv` | [4](https://doi.org/10.5281/zenodo.23496955) | 2.31 GB | `39869f0eaeaa3e815111659f751cdb07` | kerlink001's uplinks before the sensor cleaning |
-| `cleaned_dataset_per_device.csv` | `3.cleaned_dataset_per_device.csv` | [4](https://doi.org/10.5281/zenodo.23496955) | 0.45 GB | `638d918ffc3a15bb10564c852df6e6b0` | kerlink001's uplinks after the sensor cleaning |
-
-Notebook 01 writes the frame table, `Data_Files/frames.parquet`: one row per frame (device, session and frame counter), with the gateways that received it, the network server's time of its first copy, kerlink001's own clock at reception, its five sensor readings, and whether the two kerlink001 files hold it. `Data_Files/` is not versioned.
+A fresh clone reproduces every file in `Results/` and `Figures/` byte for byte in about 12&nbsp;min, with a memory peak of 17.5&nbsp;GB (checked on Ubuntu 24.04 with Python 3.12.3). Every random draw comes from a generator with a fixed seed. Notebook 07 needs Arial and Times New Roman, on Ubuntu from `ttf-mscorefonts-installer`. The executed notebooks and the tracked results hold the reported run, so they can be read without running anything.
 
 ## Notebooks
 
-| Notebook | What it does | Results |
+| Notebook | Content | Writes |
 |---|---|---|
-| [`01_Data_and_Counters`](01_Data_and_Counters.ipynb) | Frames of the raw export, sessions, gateways, the SF schedule, and the two published kerlink001 files against the frames | `01_*.csv` |
-| [`02_Reconstruction_and_Silences`](02_Reconstruction_and_Silences.ipynb) | The packet-counter reconstruction on the cleaned file, rule for rule as first applied, and with the same rule on three frame records; shared silences; thresholds from 2 to 60 min | `02_*.csv` |
-| [`03_Loss_Ledger`](03_Loss_Ledger.ipynb) | Every attempt booked to one stage, each missing frame at its place in time; delivery ratios on one denominator, with thresholds from 2 to 60 min and 95 % intervals from a moving-block bootstrap over the days within each SF schedule; the pass rates of the five stages and the availability of the two records; each kerlink001 silence located; the cleaned file's clock | `03_*.csv` |
-| [`04_Attempts_Without_Frame`](04_Attempts_Without_Frame.ipynb) | Attempts that sent no frame by schedule and month, their place in the SF cycle, the timing against the duty cycle, and the frames of ED1's six days of 30 May to 4 June 2025 against its usual level at kerlink001 | `04_*.csv` |
-| [`05_Environment_and_Delivery`](05_Environment_and_Delivery.ipynb) | The five sensor readings against kerlink001's reception on the frames that a community gateway received, the cleaning, and the cleaned file: logistic models per interquartile range with the device, hour, weekday, SF and month held fixed, the five readings together, the highest against the lowest fifth, Holm's correction and each odds ratio in percentage points, and the community gateways' reception by month | `05_*.csv` |
-| [`06_Acknowledgments_and_Retransmissions`](06_Acknowledgments_and_Retransmissions.ipynb) | kerlink001's delay to the network server, the frames it misses against its own acknowledgments and the other devices' uplinks, by the server's clock and on kerlink001's own counter, frames stored late after a retransmission, the runs of attempts without a frame against a model of the modem firmware, the server's limits on retransmissions, the modems' refusals during each silence of the network record, and 95 % intervals for the shares | `06_*.csv` |
-| [`07_Figures`](07_Figures.ipynb) | Four figures as vector PDFs at their printed width, with text of 8 pt or more: an example of a shared silence, the year by device and day (the attempts refused by the modem and the frames not stored), the refused attempts by position in the SF cycle, and the acknowledgments and retransmissions | `07_*.csv`, `Figures/*.pdf` |
+| [`01_Data_and_Counters`](01_Data_and_Counters.ipynb) | frames, sessions and gateways of the raw export, against the two kerlink001 files | `01_*.csv`, the frame table |
+| [`02_Reconstruction_and_Silences`](02_Reconstruction_and_Silences.ipynb) | the packet-counter reconstruction on the cleaned file and on three frame records, and the silences | `02_*.csv` |
+| [`03_Loss_Ledger`](03_Loss_Ledger.ipynb) | where each attempt ended, the delivery ratios, the pass rates and the availability | `03_*.csv` |
+| [`04_Attempts_Without_Frame`](04_Attempts_Without_Frame.ipynb) | the attempts that sent no frame, against the duty cycle | `04_*.csv` |
+| [`05_Environment_and_Delivery`](05_Environment_and_Delivery.ipynb) | the five sensor readings against reception, the cleaning and the cleaned file | `05_*.csv` |
+| [`06_Acknowledgments_and_Retransmissions`](06_Acknowledgments_and_Retransmissions.ipynb) | kerlink001's misses during acknowledgments, the retransmissions, and the refusals during silences | `06_*.csv` |
+| [`07_Figures`](07_Figures.ipynb) | the four figures as PDF, and the year by device and day also as SVG | `07_*.csv`, `Figures/` |
 
-[`loss_ledger.py`](loss_ledger.py) holds the shared code: the data files, the frame table, the reconstruction, the shared silences and the moving-block bootstrap.
+[`loss_ledger.py`](loss_ledger.py) holds the shared code: the data files, the frame table, the reconstruction, the silences and the moving-block bootstrap.
 
-## Environment
+## Data
 
-Python 3.12 with the packages of [`requirements.txt`](requirements.txt), on the kernel `lorawan-loss-ledger` (see the quick start). Notebook 07 draws its text in Arial and Times New Roman and stops if matplotlib does not find them; on Ubuntu they come with the package `ttf-mscorefonts-installer`.
+`get_data.sh` downloads three files of the [Zenodo record](https://doi.org/10.5281/zenodo.15349730) into `../all_data_files/`, beside the repository, drops the number before each name and checks each file's MD5 checksum. A file already there with the right checksum is kept.
 
-## Origin of the method
+| Zenodo file | Version | Size | Holds |
+|---|---|---:|---|
+| `1.unsorted_combined_measurements_data.csv` | [3](https://doi.org/10.5281/zenodo.23127026) | 2.86&nbsp;GB | every uplink, with the gateways that received it (up to four) |
+| `1.combined_measurements_data.csv` | [4](https://doi.org/10.5281/zenodo.23496955) | 2.31&nbsp;GB | kerlink001's uplinks before the sensor cleaning |
+| `3.cleaned_dataset_per_device.csv` | [4](https://doi.org/10.5281/zenodo.23496955) | 0.45&nbsp;GB | kerlink001's uplinks after the sensor cleaning |
 
-The packet-counter reconstruction is the method of Vincent Mwenda Mworia's Master's thesis, *Event-Conditioned Reliability Analysis of Indoor LoRaWAN Links Using Packet-Counter Reconstruction* (University of Siegen, 2026, [doi:10.5281/zenodo.24127720](https://doi.org/10.5281/zenodo.24127720)), and of the analysis code that goes with it. This repository applies it rule for rule to the cleaned file and rebuilds it on frames, with the record of every gateway, the removals of the cleaning and the timing of the attempts.
+Notebook 01 writes the frame table, `Data_Files/frames.parquet` (one row per frame, not versioned).
 
-## Citation
+## Cite and credit
 
-Cite the code with [`CITATION.cff`](CITATION.cff). For the measurements, cite the [dataset](https://doi.org/10.5281/zenodo.15349730) and the data paper: N. M. Obiri and K. Van Laerhoven, "A Comprehensive Data Description for LoRaWAN Path Loss Measurements in an Indoor Office Setting: Effects of Environmental Factors," *IEEE Access*, vol. 13, pp. 83148–83170, 2025, doi:10.1109/ACCESS.2025.3569164.
+- Code: [`CITATION.cff`](CITATION.cff).
+- Data: the [dataset](https://doi.org/10.5281/zenodo.15349730) and its data paper, N. M. Obiri and K. Van Laerhoven, "A Comprehensive Data Description for LoRaWAN Path Loss Measurements in an Indoor Office Setting: Effects of Environmental Factors," *IEEE Access*, vol. 13, pp. 83148–83170, 2025, doi:10.1109/ACCESS.2025.3569164.
+- Method: the packet-counter reconstruction comes from Vincent Mwenda Mworia's Master's thesis, *Event-Conditioned Reliability Analysis of Indoor LoRaWAN Links Using Packet-Counter Reconstruction* (University of Siegen, 2026, [doi:10.5281/zenodo.24127720](https://doi.org/10.5281/zenodo.24127720)), and from the analysis code that goes with it. This repository rebuilds it on frames, with the record of every gateway, the removals of the cleaning and the timing of the attempts.
 
 ## License
 
